@@ -36,7 +36,7 @@ Daily auto-updated board of **246 live, verified Remote Worldwide, UAE/GCC, and 
 
 ## Live Board Overview
 
-- **Last synced:** `Thu, 03 Dec 2026 20:24:26 UTC`
+- **Last synced:** `Thu, 03 Dec 2026 20:30:26 UTC`
 - **Live verified roles in this README:** **246** across **139** employers
 - **Explore regional hubs:** [Remote Worldwide](https://tivrin.com/remote) · [UAE](https://tivrin.com/ae/jobs) · [Saudi Arabia](https://tivrin.com/sa/jobs) · [Qatar](https://tivrin.com/qa/jobs) · [Global Overseas Hub](https://tivrin.com/overseas) · [India Fresher & Off-Campus Board](https://github.com/tivrin/india-fresher-off-campus-jobs-2026)
 
@@ -207,9 +207,9 @@ Daily auto-updated board of **246 live, verified Remote Worldwide, UAE/GCC, and 
 | **Al Ghurair** | Senior Engineer - Design | United Arab Emirates, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/senior-engineer-design-al-ghurair-united-arab-emirates-716246) |
 | **Claroty** | Solution Engineer | Remote, UAE | Remote · Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/solution-engineer-claroty-dubai-715604) |
 | **Egis Group** | Senior Architect - Site | Dubai, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/senior-architect-site-egis-group-dubai-713381) |
-| **Mace** | Senior Development Manager | Dubai, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/senior-development-manager-mace-dubai-711710) |
 | **Mindrift** | Medical Lab Report Holder - Freelance AI Data Contributor | Remote, UAE | Remote · Visa | Nov 28 | [Apply →](https://tivrin.com/jobs/medical-lab-report-holder-freelance-ai-data-contributor-mindrift-dubai-709041) |
 | **The Greater Change** | Deputy CEO - Real Estate Development (Wellness, Longevity & Technology) | Dubai, UAE | Visa | Dec 2 | [Apply →](https://tivrin.com/jobs/deputy-ceo-real-estate-development-wellness-longevity-and-technology-the-greater-change-dubai-741226) |
+| **Mace** | Senior Development Manager | Dubai, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/senior-development-manager-mace-dubai-711710) |
 | **OpenText** | Principal Architect | Dubai, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/principal-architect-opentext-dubai-709679) |
 | **Marriott International** | Assistant Engineering Manager - The Abu Dhabi EDITION | Abu Dhabi, UAE | Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/assistant-engineering-manager-the-abu-dhabi-edition-marriott-international-abu-dhabi-704917) |
 | **Snowflake** | Solutions Architect, Pre-Sales (Migrations & AI) | Remote, UAE | Remote · Visa | Nov 27 | [Apply →](https://tivrin.com/jobs/solutions-architect-pre-sales-migrations-and-ai-snowflake-dubai-718608) |

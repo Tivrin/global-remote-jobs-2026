@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:24:26.864Z",
+  "updated_at": "2026-12-03T20:30:26.688Z",
   "source": "https://tivrin.com/mcp/public",
   "total_jobs": 246,
   "categories": [
@@ -1823,21 +1823,6 @@
           "url": "https://tivrin.com/jobs/senior-architect-site-egis-group-dubai-713381"
         },
         {
-          "job_id": 711710,
-          "employer": "Mace",
-          "title": "Senior Development Manager",
-          "country": "AE",
-          "location": "Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-27",
-          "posted_short": "Nov 27",
-          "url": "https://tivrin.com/jobs/senior-development-manager-mace-dubai-711710"
-        },
-        {
           "job_id": 709041,
           "employer": "Mindrift",
           "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
@@ -1866,6 +1851,21 @@
           "posted_on": "2026-12-02",
           "posted_short": "Dec 2",
           "url": "https://tivrin.com/jobs/deputy-ceo-real-estate-development-wellness-longevity-and-technology-the-greater-change-dubai-741226"
+        },
+        {
+          "job_id": 711710,
+          "employer": "Mace",
+          "title": "Senior Development Manager",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-11-27",
+          "posted_short": "Nov 27",
+          "url": "https://tivrin.com/jobs/senior-development-manager-mace-dubai-711710"
         },
         {
           "job_id": 709679,
