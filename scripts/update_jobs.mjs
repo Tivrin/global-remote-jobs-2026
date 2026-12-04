@@ -355,7 +355,7 @@ ${rows}
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **${totalJobs} live, verified Remote Worldwide, UAE/GCC, and international roles** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**490,000+ open job postings across 36,000+ employers**).
+Daily auto-updated board of **${totalJobs} live, verified Remote Worldwide, UAE/GCC, and international roles** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
