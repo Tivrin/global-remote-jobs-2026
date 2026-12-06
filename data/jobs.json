@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:39:37.828Z",
+  "updated_at": "2026-12-06T13:51:27.389Z",
   "source": "https://tivrin.com/mcp/public",
   "total_jobs": 243,
   "categories": [
@@ -639,36 +639,6 @@
           "url": "https://tivrin.com/jobs/growth-analyst-m-f-d-kayzen-remote-722781"
         },
         {
-          "job_id": 719576,
-          "employer": "Zapier",
-          "title": "Sr. Engineer, Infrastructure Security",
-          "country": "REMOTE",
-          "location": "Remote, worldwide",
-          "work_mode": "Remote",
-          "remote_scope": "remote_region",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-10-22",
-          "posted_short": "Oct 22",
-          "url": "https://tivrin.com/jobs/sr-engineer-infrastructure-security-zapier-remote-719576"
-        },
-        {
-          "job_id": 719287,
-          "employer": "Deepgram",
-          "title": "Director of AI/ML Research, Text-to-Speech",
-          "country": "REMOTE",
-          "location": "Remote, worldwide",
-          "work_mode": "Remote",
-          "remote_scope": "remote_region",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-10-22",
-          "posted_short": "Oct 22",
-          "url": "https://tivrin.com/jobs/director-of-ai-ml-research-text-to-speech-deepgram-london-719287"
-        },
-        {
           "job_id": 717188,
           "employer": "Nebius",
           "title": "Engineering manager - Network infrastructure - APAC",
@@ -714,6 +684,21 @@
           "url": "https://tivrin.com/jobs/staff-software-engineer-network-infrastructure-apac-nebius-singapore-717190"
         },
         {
+          "job_id": 719576,
+          "employer": "Zapier",
+          "title": "Sr. Engineer, Infrastructure Security",
+          "country": "REMOTE",
+          "location": "Remote, worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-22",
+          "posted_short": "Oct 22",
+          "url": "https://tivrin.com/jobs/sr-engineer-infrastructure-security-zapier-remote-719576"
+        },
+        {
           "job_id": 717189,
           "employer": "Nebius",
           "title": "Staff Site Reliability engineer - Network infrastructure - APAC",
@@ -727,6 +712,21 @@
           "posted_on": "2026-10-20",
           "posted_short": "Oct 20",
           "url": "https://tivrin.com/jobs/staff-site-reliability-engineer-network-infrastructure-apac-nebius-singapore-717189"
+        },
+        {
+          "job_id": 719287,
+          "employer": "Deepgram",
+          "title": "Director of AI/ML Research, Text-to-Speech",
+          "country": "REMOTE",
+          "location": "Remote, worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-10-22",
+          "posted_short": "Oct 22",
+          "url": "https://tivrin.com/jobs/director-of-ai-ml-research-text-to-speech-deepgram-london-719287"
         }
       ]
     },
@@ -1051,21 +1051,6 @@
           "url": "https://tivrin.com/jobs/regional-sales-manager-singapore-based-lighthouse-singapore-722834"
         },
         {
-          "job_id": 739749,
-          "employer": "Bybit",
-          "title": "TradFi Solutions Expert",
-          "country": "REMOTE",
-          "location": "Remote, worldwide",
-          "work_mode": "Remote",
-          "remote_scope": "remote_region",
-          "visa_sponsored": false,
-          "pay": null,
-          "details": "Remote",
-          "posted_on": "2026-12-01",
-          "posted_short": "Dec 1",
-          "url": "https://tivrin.com/jobs/tradfi-solutions-expert-bybit-abu-dhabi-739749"
-        },
-        {
           "job_id": 717304,
           "employer": "Amtech Software",
           "title": "EMEA Account Manager",
@@ -1079,6 +1064,21 @@
           "posted_on": "2026-11-26",
           "posted_short": "Nov 26",
           "url": "https://tivrin.com/jobs/emea-account-manager-amtech-software-remote-717304"
+        },
+        {
+          "job_id": 739749,
+          "employer": "Bybit",
+          "title": "TradFi Solutions Expert",
+          "country": "REMOTE",
+          "location": "Remote, worldwide",
+          "work_mode": "Remote",
+          "remote_scope": "remote_region",
+          "visa_sponsored": false,
+          "pay": null,
+          "details": "Remote",
+          "posted_on": "2026-12-01",
+          "posted_short": "Dec 1",
+          "url": "https://tivrin.com/jobs/tradfi-solutions-expert-bybit-abu-dhabi-739749"
         },
         {
           "job_id": 729625,
@@ -1613,6 +1613,21 @@
           "url": "https://tivrin.com/jobs/senior-corporate-credit-manager-radisson-hotel-group-dubai-749503"
         },
         {
+          "job_id": 773613,
+          "employer": "Thales",
+          "title": "Program Manager",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-03",
+          "posted_short": "Dec 3",
+          "url": "https://tivrin.com/jobs/program-manager-thales-dubai-773613"
+        },
+        {
           "job_id": 768876,
           "employer": "Rockwellautomation",
           "title": "Manager Consultant",
@@ -1626,21 +1641,6 @@
           "posted_on": "2026-12-03",
           "posted_short": "Dec 3",
           "url": "https://tivrin.com/jobs/manager-consultant-rockwellautomation-abu-dhabi-768876"
-        },
-        {
-          "job_id": 765936,
-          "employer": "Thales",
-          "title": "Program Manager",
-          "country": "AE",
-          "location": "Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-03",
-          "posted_short": "Dec 3",
-          "url": "https://tivrin.com/jobs/program-manager-thales-dubai-765936"
         },
         {
           "job_id": 741225,
@@ -1948,11 +1948,11 @@
           "title": "Marsh Strategic Growth Initiatives Project Manager, IMEA",
           "country": "AE",
           "location": "Dubai, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
+          "work_mode": "Hybrid",
+          "remote_scope": "hybrid",
           "visa_sponsored": true,
           "pay": null,
-          "details": "Visa",
+          "details": "Hybrid · Visa",
           "posted_on": "2026-12-01",
           "posted_short": "Dec 1",
           "url": "https://tivrin.com/jobs/marsh-strategic-growth-initiatives-project-manager-imea-marsh-mclennan-dubai-760977"
@@ -2001,21 +2001,6 @@
           "posted_on": "2026-11-30",
           "posted_short": "Nov 30",
           "url": "https://tivrin.com/jobs/technical-success-manager-black-duck-software-remote-735485"
-        },
-        {
-          "job_id": 759570,
-          "employer": "Victaulic Piping Products",
-          "title": "Master Data Analyst",
-          "country": "AE",
-          "location": "United Arab Emirates, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-01",
-          "posted_short": "Dec 1",
-          "url": "https://tivrin.com/jobs/master-data-analyst-victaulic-piping-products-united-arab-emirates-759570"
         },
         {
           "job_id": 758077,
@@ -2172,7 +2157,7 @@
           "employer": "Philips",
           "title": "IR H&AM Service Delivery Leader",
           "country": "AE",
-          "location": "United Arab Emirates, UAE",
+          "location": "Amsterdam, UAE",
           "work_mode": "On-site",
           "remote_scope": "onsite",
           "visa_sponsored": true,
@@ -2226,6 +2211,21 @@
           "posted_on": "2026-11-27",
           "posted_short": "Nov 27",
           "url": "https://tivrin.com/jobs/senior-engineer-design-al-ghurair-united-arab-emirates-716246"
+        },
+        {
+          "job_id": 715604,
+          "employer": "Claroty",
+          "title": "Solution Engineer",
+          "country": "AE",
+          "location": "Remote, UAE",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-11-27",
+          "posted_short": "Nov 27",
+          "url": "https://tivrin.com/jobs/solution-engineer-claroty-dubai-715604"
         }
       ]
     },
@@ -2235,11 +2235,26 @@
       "count": 50,
       "jobs": [
         {
-          "job_id": 771043,
-          "employer": "Marriott International",
-          "title": "Assistant Restaurant Manager",
-          "country": "OM",
-          "location": "Oman, Oman",
+          "job_id": 774718,
+          "employer": "Hitachi",
+          "title": "GIS I&C Engineer",
+          "country": "SA",
+          "location": "Dammam, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/gis-iandc-engineer-hitachi-dammam-774718"
+        },
+        {
+          "job_id": 773058,
+          "employer": "Müller`s Solutions",
+          "title": "Consulting/Engagement Senior Manager",
+          "country": "SA",
+          "location": "Riyadh, KSA",
           "work_mode": "On-site",
           "remote_scope": "onsite",
           "visa_sponsored": true,
@@ -2247,7 +2262,82 @@
           "details": "Visa",
           "posted_on": "2026-12-05",
           "posted_short": "Dec 5",
-          "url": "https://tivrin.com/jobs/assistant-restaurant-manager-marriott-international-oman-771043"
+          "url": "https://tivrin.com/jobs/consulting-engagement-senior-manager-m-ller-s-solutions-riyadh-773058"
+        },
+        {
+          "job_id": 774686,
+          "employer": "AccorHotel",
+          "title": "Security Officer",
+          "country": "OM",
+          "location": "Muscat, Oman",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/security-officer-accorhotel-muscat-774686"
+        },
+        {
+          "job_id": 774395,
+          "employer": "Marriott International",
+          "title": "Assistant Marketing Manager",
+          "country": "OM",
+          "location": "Muscat, Oman",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/assistant-marketing-manager-marriott-international-muscat-774395"
+        },
+        {
+          "job_id": 774289,
+          "employer": "bp",
+          "title": "Intern - Upstream - Quality Engineer - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-quality-engineer-oman-bp-muscat-774289"
+        },
+        {
+          "job_id": 774286,
+          "employer": "bp",
+          "title": "Intern - Upstream - Process Engineer - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-process-engineer-oman-bp-muscat-774286"
+        },
+        {
+          "job_id": 774284,
+          "employer": "bp",
+          "title": "Intern - Upstream - Operations Engineer - Oman",
+          "country": "OM",
+          "location": "Remote, Oman",
+          "work_mode": "Remote",
+          "remote_scope": "remote_city",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Remote · Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/intern-upstream-operations-engineer-oman-bp-muscat-774284"
         },
         {
           "job_id": 764592,
@@ -2445,36 +2535,6 @@
           "url": "https://tivrin.com/jobs/backend-full-stack-developer-java-angular-react-citi-bahrain-761408"
         },
         {
-          "job_id": 752581,
-          "employer": "Aster DM Healthcare",
-          "title": "Assistant Manager.MEP.Aster Hospital - Sohar",
-          "country": "OM",
-          "location": "Sohar, Oman",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-03",
-          "posted_short": "Dec 3",
-          "url": "https://tivrin.com/jobs/assistant-manager-mep-aster-hospital-sohar-aster-dm-healthcare-sohar-752581"
-        },
-        {
-          "job_id": 760309,
-          "employer": "Hitachi",
-          "title": "GIS I&C Engineer",
-          "country": "SA",
-          "location": "Dammam, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-01",
-          "posted_short": "Dec 1",
-          "url": "https://tivrin.com/jobs/gis-iandc-engineer-hitachi-dammam-760309"
-        },
-        {
           "job_id": 734488,
           "employer": "IHG Career",
           "title": "General Manager - Crowne Plaza Madina Al Haramain",
@@ -2625,6 +2685,36 @@
           "url": "https://tivrin.com/jobs/es-operations-manager-siemens-healthineers-riyadh-753980"
         },
         {
+          "job_id": 774528,
+          "employer": "Chalhoub Group",
+          "title": "Sustainability Trainee - Tamheer Program - Jeddah",
+          "country": "SA",
+          "location": "Jeddah, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/sustainability-trainee-tamheer-program-jeddah-chalhoub-group-jeddah-774528"
+        },
+        {
+          "job_id": 774527,
+          "employer": "Chalhoub Group",
+          "title": "Fashion Consultant - Lacoste - Al Shubaily Grand Mall - Khobar",
+          "country": "SA",
+          "location": "Al Khobar, KSA",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-06",
+          "posted_short": "Dec 6",
+          "url": "https://tivrin.com/jobs/fashion-consultant-lacoste-al-shubaily-grand-mall-khobar-chalhoub-group-al-khobar-774527"
+        },
+        {
           "job_id": 723389,
           "employer": "KEO International Consultants",
           "title": "Lead Mechanical Engineer",
@@ -2655,6 +2745,21 @@
           "url": "https://tivrin.com/jobs/operations-manager-brenntag-ingredients-dammam-755844"
         },
         {
+          "job_id": 773517,
+          "employer": "Stranger Soccer",
+          "title": "License Owner, Bahrain",
+          "country": "BH",
+          "location": "Bahrain, Bahrain",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-12-05",
+          "posted_short": "Dec 5",
+          "url": "https://tivrin.com/jobs/license-owner-bahrain-stranger-soccer-bahrain-773517"
+        },
+        {
           "job_id": 725822,
           "employer": "IHG Career",
           "title": "Finance and Business Support Manager",
@@ -2668,21 +2773,6 @@
           "posted_on": "2026-11-29",
           "posted_short": "Nov 29",
           "url": "https://tivrin.com/jobs/finance-and-business-support-manager-ihg-career-saudi-arabia-725822"
-        },
-        {
-          "job_id": 759090,
-          "employer": "Jones Lang LaSalle Building Operations",
-          "title": "Senior Manager",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-29",
-          "posted_short": "Nov 29",
-          "url": "https://tivrin.com/jobs/senior-manager-jones-lang-lasalle-building-operations-riyadh-759090"
         },
         {
           "job_id": 759089,
@@ -2805,21 +2895,6 @@
           "url": "https://tivrin.com/jobs/assistant-cost-controller-accorhotel-doha-759617"
         },
         {
-          "job_id": 753581,
-          "employer": "CO_AFSSA Apex Fund Services S.A.",
-          "title": "Graduate Associate",
-          "country": "QA",
-          "location": "Doha, Qatar",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-04",
-          "posted_short": "Dec 4",
-          "url": "https://tivrin.com/jobs/graduate-associate-co-afssa-apex-fund-services-s-a-doha-753581"
-        },
-        {
           "job_id": 756545,
           "employer": "Burjline Builders",
           "title": "Personal Assistant",
@@ -2908,81 +2983,6 @@
           "posted_on": "2026-11-26",
           "posted_short": "Nov 26",
           "url": "https://tivrin.com/jobs/bi-solution-architect-technical-lead-datamatics-technologies-riyadh-748408"
-        },
-        {
-          "job_id": 759091,
-          "employer": "Jones Lang LaSalle Building Operations",
-          "title": "Senior Manager – Financial and Property Management Consultancy Services",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-27",
-          "posted_short": "Nov 27",
-          "url": "https://tivrin.com/jobs/senior-manager-financial-and-property-management-consultancy-services-jones-lang-lasalle-building-operations-riyadh-759091"
-        },
-        {
-          "job_id": 758673,
-          "employer": "EY",
-          "title": "MENA Finance Treasury Lead - Associate Director / Senior Manager (Based…",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-27",
-          "posted_short": "Nov 27",
-          "url": "https://tivrin.com/jobs/mena-finance-treasury-lead-associate-director-senior-manager-based-anywhere-in-mena-ey-riyadh-758673"
-        },
-        {
-          "job_id": 756893,
-          "employer": "Franklin Electric",
-          "title": "Branch Manager",
-          "country": "SA",
-          "location": "Saudi Arabia, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-27",
-          "posted_short": "Nov 27",
-          "url": "https://tivrin.com/jobs/branch-manager-franklin-electric-saudi-arabia-756893"
-        },
-        {
-          "job_id": 718676,
-          "employer": "Tamara",
-          "title": "Collections Team Lead",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-11-27",
-          "posted_short": "Nov 27",
-          "url": "https://tivrin.com/jobs/collections-team-lead-tamara-riyadh-718676"
-        },
-        {
-          "job_id": 741696,
-          "employer": "KEO International Consultants",
-          "title": "Executive Director – PMI Services",
-          "country": "SA",
-          "location": "Riyadh, KSA",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": null,
-          "details": "Visa",
-          "posted_on": "2026-12-03",
-          "posted_short": "Dec 3",
-          "url": "https://tivrin.com/jobs/executive-director-pmi-services-keo-international-consultants-riyadh-741696"
         }
       ]
     },
@@ -3185,21 +3185,6 @@
           "posted_on": "2026-11-26",
           "posted_short": "Nov 26",
           "url": "https://tivrin.com/jobs/account-executive-dualentry-london-719667"
-        },
-        {
-          "job_id": 704557,
-          "employer": "DuPont",
-          "title": "Europe/Middle East Regional Market Manager for Systems & Filtration (m/f/d(",
-          "country": "AE",
-          "location": "Paris, UAE",
-          "work_mode": "On-site",
-          "remote_scope": "onsite",
-          "visa_sponsored": true,
-          "pay": "€51.1k–€94.9k/yr · Tax-free",
-          "details": "Visa · €51.1k–€94.9k/yr · Tax-free",
-          "posted_on": "2026-11-20",
-          "posted_short": "Nov 20",
-          "url": "https://tivrin.com/jobs/europe-middle-east-regional-market-manager-for-systems-and-filtration-m-f-d-dupont-paris-704557"
         },
         {
           "job_id": 704556,
@@ -3620,6 +3605,21 @@
           "posted_on": "2026-11-17",
           "posted_short": "Nov 17",
           "url": "https://tivrin.com/jobs/head-of-compute-sales-and-partnerships-gomining-london-707519"
+        },
+        {
+          "job_id": 756790,
+          "employer": "WV India",
+          "title": "Enterprise Data & AI Integration Architect",
+          "country": "AE",
+          "location": "Dubai, UAE",
+          "work_mode": "On-site",
+          "remote_scope": "onsite",
+          "visa_sponsored": true,
+          "pay": null,
+          "details": "Visa",
+          "posted_on": "2026-10-30",
+          "posted_short": "Oct 30",
+          "url": "https://tivrin.com/jobs/enterprise-data-and-ai-integration-architect-wv-india-united-arab-emirates-756790"
         },
         {
           "job_id": 718626,
