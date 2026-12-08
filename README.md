@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **239 live, verified Remote Worldwide, UAE/GCC, and international roles** across **135 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated board of **239 live, verified Remote Worldwide, UAE/GCC, and international roles** across **135 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -63,7 +63,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 - [**Relocation Parity (36 Global Hubs)**](https://tivrin.com/tools/relocation-compare) — Benchmark real purchasing power, taxes, 1BR rent, and monthly savings across London, Dubai, New York, Berlin, Singapore & Bengaluru.
 - [**ATS Resume Score & Tailor**](https://tivrin.com/tools/resume-score) — Match your resume against any job description and surface missing requirements.
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify international job links, visa claims, and offer letters against official employer sites.
-- [**Use Tivrin Inside Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server)) with zero sign-in.
+- [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026) · [**Download Mobile & Desktop Apps**](https://tivrin.com/download) · [**1-Click Browser Extension**](https://tivrin.com/extension)
+- [**Query Live Jobs in Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector)) with zero sign-in.
 
 ---
 
