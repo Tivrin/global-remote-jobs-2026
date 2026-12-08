@@ -128,7 +128,108 @@ const JUNK_EMPLOYER_RE =
   /^(confidential|anonymous|unknown|n\/a|none|hiring for|client of|leading\s|reputed\s|candidate experience|hr[\s\-–]+talent|talent acquisition|career\s*portal|apply\s*now|home\s*\|)|\b(recruitment agency|placement services?|manpower|staffing solutions?|20four7va|careerjet|shine\.com|naukri|ewor|jobgether|workers town|jobbasket)\b/i;
 
 const OFF_TOPIC_TITLE_RE =
-  /\b(bell attendant|receptionist|housekeeping|steward|waiter|waitress|commis|chef de partie|sous chef|barista|bartender|beautician|beauty consultant|consultant beauty|salon|spa therapist|massage|room attendant|laundry|valet|concierge|f&b attendant|pool attendant|lifeguard|chauffeur|driver|security guard|cleaner|janitor|dishwasher|kitchen helper|butcher|baker|hostess|unpaid|volunteer|co-founder\s*\/\s*c[eiotm]o)\b/i;
+  /\b(bell attendant|receptionist|housekeeping|steward|waiter|waitress|commis|chef de partie|sous chef|barista|bartender|beautician|beauty consultant|consultant beauty|salon|spa therapist|massage|room attendant|laundry|valet|concierge|f&b attendant|pool attendant|lifeguard|chauffeur|driver|security guard|cleaner|janitor|dishwasher|kitchen helper|butcher|baker|hostess|unpaid|volunteer|co-founder\s*\/\s*c[eiotm]o|gst)\b/i;
+
+const RETAIL_BEAUTY_RE =
+  /\b(fragrances? consultant|beauty expert|beauty advisor|counter manager|retail manager|store manager|sales associate|stockroom)\b/i;
+const UK_STORE_MISMATCH_RE =
+  /\b(london|oxford street|edinburgh|selfridges|john lewis|h beauty|harrods|manchester|birmingham|knightsbridge|covent garden)\b/i;
+const GCC_COUNTRIES = new Set(["AE", "SA", "QA", "BH", "OM", "KW"]);
+const GCC_CURRENCIES = new Set(["AED", "SAR", "QAR", "BHD", "OMR", "KWD"]);
+const INR_PAY_RE = /₹|\blakh\b|\bL\s+a\s+year\b|\bINR\b/i;
+const GCC_PAY_RE = /\b(AED|SAR|QAR|BHD|OMR|KWD)\b/i;
+const NON_GCC_PAY_RE = /[€$£₹]|\b(EUR|USD|GBP|INR|CAD|AUD|SGD|CHF|SEK|NOK|DKK|PLN)\b/i;
+
+const COUNTRY_ALIASES = new Map([
+  ["united arab emirates", "UAE"],
+  ["uae", "UAE"],
+  ["u.a.e.", "UAE"],
+  ["united kingdom", "UK"],
+  ["uk", "UK"],
+  ["great britain", "UK"],
+  ["united states", "USA"],
+  ["united states of america", "USA"],
+  ["usa", "USA"],
+  ["saudi arabia", "KSA"],
+  ["ksa", "KSA"],
+  ["kingdom of saudi arabia", "KSA"],
+  ["remote", "Remote"],
+  ["worldwide", "Worldwide"],
+]);
+
+const LABEL_TO_CODE = {
+  uae: "AE",
+  ksa: "SA",
+  qatar: "QA",
+  bahrain: "BH",
+  oman: "OM",
+  kuwait: "KW",
+  uk: "GB",
+  usa: "US",
+  germany: "DE",
+  singapore: "SG",
+  canada: "CA",
+  australia: "AU",
+  india: "IN",
+};
+
+const CODE_TO_LABEL = {
+  AE: "UAE",
+  SA: "KSA",
+  QA: "Qatar",
+  BH: "Bahrain",
+  OM: "Oman",
+  KW: "Kuwait",
+  GB: "UK",
+  UK: "UK",
+  US: "USA",
+  DE: "Germany",
+  SG: "Singapore",
+  CA: "Canada",
+  AU: "Australia",
+  IN: "India",
+};
+
+const COUNTRY_CITIES = {
+  AE: ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah", "Al Ain", "Umm Al Quwain"],
+  SA: ["Riyadh", "Jeddah", "Dammam", "Khobar", "Al Khobar", "NEOM", "Dhahran", "Jubail", "Mecca", "Medina", "Tabuk", "Yanbu"],
+  QA: ["Doha", "Lusail", "Al Wakrah", "Mesaieed"],
+  BH: ["Manama", "Muharraq", "Riffa"],
+  OM: ["Muscat", "Sohar", "Salalah", "Duqm"],
+  KW: ["Kuwait City", "Hawalli", "Salmiya", "Ahmadi"],
+  GB: ["London", "Manchester", "Edinburgh", "Birmingham", "Bristol", "Cambridge", "Oxford", "Leeds", "Glasgow", "Belfast", "Milton Keynes", "Stevenage", "Reading", "Sheffield"],
+  US: ["New York", "New York City", "San Francisco", "Seattle", "Austin", "Boston", "Chicago", "Los Angeles", "San Jose", "San Mateo", "Palo Alto", "Mountain View", "Atlanta", "Denver", "Dallas", "Washington", "Miami", "San Diego"],
+  DE: ["Berlin", "Munich", "Frankfurt", "Hamburg", "Cologne", "Stuttgart", "Dusseldorf", "Düsseldorf"],
+  FR: ["Paris", "Lyon", "Marseille", "Toulouse", "Nice"],
+  IE: ["Dublin", "Cork", "Galway"],
+  NL: ["Amsterdam", "Rotterdam", "Utrecht"],
+  ES: ["Madrid", "Barcelona"],
+  SG: ["Singapore"],
+  CA: ["Toronto", "Vancouver", "Montreal", "Montréal", "Ottawa", "Calgary", "Waterloo"],
+  AU: ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Canberra"],
+  IN: ["Bengaluru", "Bangalore", "Mumbai", "Delhi", "New Delhi", "Gurugram", "Gurgaon", "Noida", "Hyderabad", "Pune", "Chennai", "Kolkata", "Ahmedabad", "Kochi", "Jaipur", "Chandigarh", "Indore"],
+};
+
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function normalizeLocationToken(tok) {
+  const t = String(tok || "").replace(/\s+/g, " ").trim();
+  if (!t) return "";
+  return COUNTRY_ALIASES.get(t.toLowerCase()) || t;
+}
+
+function inferCityCountry(token) {
+  const t = String(token || "").trim();
+  if (!t) return null;
+  for (const [code, cities] of Object.entries(COUNTRY_CITIES)) {
+    if (cities.some((c) => t.toLowerCase() === c.toLowerCase() || new RegExp(`\\b${escapeRegex(c)}\\b`, "i").test(t))) {
+      return code;
+    }
+  }
+  return null;
+}
 
 function cleanEmployer(raw) {
   if (!raw || typeof raw !== "string") return "";
@@ -158,19 +259,93 @@ function cleanTitle(raw) {
 
 function cleanLocation(raw, country, workMode) {
   let s = String(raw || "").replace(/\s+/g, " ").trim();
-  s = s.replace(/,\s*United Arab Emirates$/i, ", UAE");
-  s = s.replace(/,\s*United Kingdom$/i, ", UK");
-  s = s.replace(/,\s*United States$/i, ", USA");
-  s = s.replace(/,\s*Saudi Arabia$/i, ", KSA");
-  if (!s) {
-    s = country === "REMOTE" ? "Remote, Worldwide" : country || "Global";
+  let cCode = String(country || "").trim().toUpperCase();
+  if (cCode === "UK") cCode = "GB";
+
+  const rawParts = s.split(",").map((x) => normalizeLocationToken(x)).filter(Boolean);
+  const parts = [];
+  const seen = new Set();
+  for (const p of rawParts) {
+    const key = p.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      parts.push(p);
+    }
   }
-  const parts = s.split(",").map((x) => x.trim()).filter(Boolean);
+
+  if (!parts.length) {
+    s = cCode === "REMOTE" ? "Remote, Worldwide" : (CODE_TO_LABEL[cCode] || cCode || "Global");
+    if (workMode === "Remote" && !/remote/i.test(s)) return `${s} (Remote)`;
+    return s;
+  }
+
+  if (!cCode) {
+    const lastLower = parts[parts.length - 1].toLowerCase();
+    if (LABEL_TO_CODE[lastLower]) cCode = LABEL_TO_CODE[lastLower];
+  }
+
+  const targetLabel = CODE_TO_LABEL[cCode] || "";
+  const nonMeta = parts.filter((p) => !/^(remote|worldwide|hybrid|global)$/i.test(p));
+  const hasRemote = parts.some((p) => /^remote$/i.test(p));
+  const hasWorldwide = parts.some((p) => /^worldwide$/i.test(p));
+
+  if (hasRemote && hasWorldwide) {
+    return "Remote, Worldwide";
+  }
+
+  if (cCode && COUNTRY_CITIES[cCode] && nonMeta.length > 0) {
+    const targetCities = COUNTRY_CITIES[cCode];
+    const matchedTargetCity = nonMeta.find((p) =>
+      targetCities.some((c) => p.toLowerCase() === c.toLowerCase() || new RegExp(`\\b${escapeRegex(c)}\\b`, "i").test(p))
+    );
+    const foreignCity = nonMeta.find((p) => {
+      const inferred = inferCityCountry(p);
+      return inferred && inferred !== cCode;
+    });
+
+    if (matchedTargetCity && (foreignCity || parts.length > 3 || parts.join(", ").length > 34)) {
+      s = targetLabel && matchedTargetCity.toLowerCase() !== targetLabel.toLowerCase()
+        ? `${matchedTargetCity}, ${targetLabel}`
+        : matchedTargetCity;
+      if (hasRemote && !/remote/i.test(s)) s = `Remote, ${s}`;
+      if (workMode === "Remote" && !/remote/i.test(s)) return `${s} (Remote)`;
+      return s;
+    }
+
+    if (!matchedTargetCity && GCC_COUNTRIES.has(cCode)) {
+      for (const gcc of GCC_COUNTRIES) {
+        const gccMatch = nonMeta.find((p) =>
+          COUNTRY_CITIES[gcc].some((c) => p.toLowerCase() === c.toLowerCase() || new RegExp(`\\b${escapeRegex(c)}\\b`, "i").test(p))
+        );
+        if (gccMatch) {
+          const gccLabel = CODE_TO_LABEL[gcc];
+          s = gccLabel && gccMatch.toLowerCase() !== gccLabel.toLowerCase() ? `${gccMatch}, ${gccLabel}` : gccMatch;
+          if (hasRemote && !/remote/i.test(s)) s = `Remote, ${s}`;
+          if (workMode === "Remote" && !/remote/i.test(s)) return `${s} (Remote)`;
+          return s;
+        }
+      }
+    }
+
+    if (!matchedTargetCity && foreignCity) {
+      return hasRemote || workMode === "Remote" ? "Remote" : "Multi-location";
+    }
+  }
+
   if (parts.length > 3) {
-    s = `${parts[0]}, ${parts[parts.length - 1]}`;
+    return hasRemote || workMode === "Remote" ? "Remote" : "Multi-location";
   }
+
+  s = parts.join(", ");
   if (s.length > 34) {
-    s = s.slice(0, 31).trim() + "…";
+    const last = parts[parts.length - 1];
+    if (parts.length >= 2 && LABEL_TO_CODE[last.toLowerCase()] && parts[0].length + last.length + 2 <= 34) {
+      s = `${parts[0]}, ${last}`;
+    } else if (parts.length >= 2) {
+      s = "Multi-location";
+    } else {
+      s = s.slice(0, 31).trim() + "…";
+    }
   }
   if (workMode === "Remote" && !/remote/i.test(s)) {
     return `${s} (Remote)`;
@@ -199,13 +374,42 @@ function normalizeKey(str) {
     .trim();
 }
 
+function sanitizePay(job) {
+  if (!job || !job.pay || typeof job.pay !== "string") return null;
+  let pay = job.pay.replace(/\s+/g, " ").trim();
+  if (!pay) return null;
+
+  const country = String(job.country || "").trim().toUpperCase();
+  const currency = String(job.currency || "").trim().toUpperCase();
+  const isNonIndia = (Boolean(country) && country !== "IN") || job.remote_scope === "remote_worldwide";
+
+  if (isNonIndia && (currency === "INR" || INR_PAY_RE.test(pay))) {
+    return null;
+  }
+
+  const hasNonGccCurrency =
+    (Boolean(currency) && !GCC_CURRENCIES.has(currency)) ||
+    (NON_GCC_PAY_RE.test(pay) && !GCC_PAY_RE.test(pay));
+
+  if (/tax-free/i.test(pay) && hasNonGccCurrency) {
+    pay = pay
+      .replace(/\s*[·•|\-]\s*tax-free\b/gi, "")
+      .replace(/\btax-free\s*[·•|\-]?\s*/gi, "")
+      .replace(/^[\s·•|\-]+|[\s·•|\-]+$/g, "")
+      .trim();
+  }
+
+  return pay || null;
+}
+
 function formatTags(job) {
   const tags = [];
   if (job.remote_scope === "remote_worldwide") tags.push("Worldwide");
   else if (job.work_mode === "Remote") tags.push("Remote");
   else if (job.work_mode === "Hybrid") tags.push("Hybrid");
   if (job.visa_sponsored) tags.push("Visa");
-  if (job.pay) tags.push(job.pay);
+  const pay = sanitizePay(job);
+  if (pay) tags.push(pay);
   return tags.length ? tags.join(" · ") : "See listing";
 }
 
@@ -216,6 +420,12 @@ function isAcceptableJob(job) {
   if (!title || title.length < 3) return false;
   if (JUNK_EMPLOYER_RE.test(employer)) return false;
   if (OFF_TOPIC_TITLE_RE.test(title)) return false;
+  if (/\bgst\b/i.test(title) || /\bgst\b/i.test(employer)) return false;
+  if (RETAIL_BEAUTY_RE.test(title)) return false;
+  const cCode = String(job.country || "").trim().toUpperCase();
+  if (GCC_COUNTRIES.has(cCode) && UK_STORE_MISMATCH_RE.test(title) && !/\b(dubai|abu dhabi|uae|riyadh|jeddah|saudi|doha|qatar|gcc|mena|middle east)\b/i.test(title)) {
+    return false;
+  }
   return true;
 }
 
@@ -223,7 +433,7 @@ function scoreJob(job) {
   let score = 0;
   const days = typeof job.posted_days_ago === "number" ? job.posted_days_ago : 20;
   score += Math.max(0, 45 - days) * 2;
-  if (job.pay) score += 28;
+  if (sanitizePay(job)) score += 28;
   if (job.remote_scope === "remote_worldwide") score += 16;
   if (job.visa_sponsored) score += 10;
   if (/\b(engineer|developer|architect|data|ai|ml|product|designer|analyst|finance|security|devops|sre|cloud|manager|lead)\b/i.test(job.title || "")) {
@@ -343,7 +553,7 @@ ${rows}
 
   return `<div align="center">
 
-<a href="https://tivrin.com">
+<a href="https://tivrin.com/go/github">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-white-2400.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-2400.png" />
@@ -355,7 +565,7 @@ ${rows}
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **${totalJobs} live, verified Remote Worldwide, UAE/GCC, and international roles** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated board of **${totalJobs} live, verified Remote Worldwide, UAE/GCC, and international roles** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -375,6 +585,12 @@ Daily auto-updated board of **${totalJobs} live, verified Remote Worldwide, UAE/
 
 > **Apply 10x faster across global portals:** Install the [**AI Job Copilot by Tivrin Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) to autofill Workday, Greenhouse, Lever, Ashby, Google Forms, and employer career portals in **1 click**. Star this repo to track fresh remote & international roles daily!
 
+**Query live roles & stated salaries directly inside Claude, ChatGPT, or Cursor (MCP):**
+
+\`\`\`bash
+claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
+\`\`\`
+
 ---
 
 ## Live Board Overview
@@ -392,9 +608,11 @@ ${summaryRows}
 ## Global Job Seeker Toolkit
 
 - [**1-Click Autofill Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Fill Workday, Greenhouse, Lever, Ashby, and employer career portals in one click.
+- [**Offer Battle (Global Offer Compare)**](https://tivrin.com/tools/offer-compare) — Compare job offers side-by-side across USD, GBP, EUR, AED, SGD, and INR (base, equity, bonus & 4-year total comp).
+- [**Relocation Parity (36 Global Hubs)**](https://tivrin.com/tools/relocation-compare) — Benchmark real purchasing power, taxes, 1BR rent, and monthly savings across London, Dubai, New York, Berlin, Singapore & Bengaluru.
 - [**ATS Resume Score & Tailor**](https://tivrin.com/tools/resume-score) — Match your resume against any job description and surface missing requirements.
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify international job links, visa claims, and offer letters against official employer sites.
-- [**Use Tivrin Inside Claude, ChatGPT or Cursor (MCP)**](https://github.com/tivrin/tivrin-mcp-server) — Query live remote, UAE/GCC, and visa-sponsored roles straight from your AI assistant via \`https://tivrin.com/mcp/public\`.
+- [**Use Tivrin Inside Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — Connect \`https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server)) with zero sign-in.
 
 ---
 
@@ -436,7 +654,9 @@ async function main() {
     const rawPool = [];
     for (const q of cat.queries) {
       const jobs = await callMcpSearch(q);
-      rawPool.push(...jobs);
+      for (const j of jobs) {
+        rawPool.push({ ...j, country: j.country || q.country || null });
+      }
     }
 
     const deduped = [];
@@ -481,7 +701,7 @@ async function main() {
         work_mode: job.work_mode || null,
         remote_scope: job.remote_scope || null,
         visa_sponsored: Boolean(job.visa_sponsored),
-        pay: job.pay || null,
+        pay: sanitizePay(job),
         details: formatTags(job),
         posted_on: job.posted_on || null,
         posted_short: formatDate(job.posted_on),
@@ -556,7 +776,15 @@ async function main() {
   console.log("Successfully updated README.md and data/jobs.json.");
 }
 
-main().catch((err) => {
-  console.error("Update failed:", err);
-  process.exit(1);
-});
+const isDirectRun =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  main().catch((err) => {
+    console.error("Update failed:", err);
+    process.exit(1);
+  });
+}
+
+export { cleanLocation, formatTags, sanitizePay, isAcceptableJob };
