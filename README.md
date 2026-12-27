@@ -15,9 +15,9 @@
 Daily auto-updated board of **live, verified Remote Worldwide, UAE/GCC, and international roles**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (verified roles from employers' own career sites around the globe).
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
-  <a href="https://tivrin.com/remote"><img src="https://img.shields.io/badge/Remote_Worldwide-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Remote Jobs on Tivrin" /></a>
-  <a href="https://tivrin.com/ae/jobs"><img src="https://img.shields.io/badge/UAE_%26_GCC-tivrin.com-111111?style=for-the-badge&logo=globe&logoColor=FACC15" alt="UAE and GCC Jobs" /></a>
+  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Install Tivrin Chrome Extension" /></a>
+  <a href="https://tivrin.com/remote"><img src="https://img.shields.io/badge/Remote_Worldwide-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Remote Jobs on Tivrin" /></a>
+  <a href="https://tivrin.com/ae/jobs"><img src="https://img.shields.io/badge/UAE_%26_GCC-tivrin.com-111111?style=for-the-badge&logo=globe&logoColor=8FA2FF" alt="UAE and GCC Jobs" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram_Alerts-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Job Alerts" /></a>
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Tivrin iOS App" /></a>
 </p>
