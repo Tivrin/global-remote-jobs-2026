@@ -23,7 +23,7 @@ Daily auto-updated board of **live, verified Remote Worldwide, UAE/GCC, and inte
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Verified_Openings-235-16a34a?style=flat-square" alt="Verified Openings" />
+  <img src="https://img.shields.io/badge/Verified_Openings-248-16a34a?style=flat-square" alt="Verified Openings" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_04:30_UTC-2563eb?style=flat-square" alt="Daily Auto Update" />
   <img src="https://img.shields.io/badge/Source-Tivrin_Live_MCP-111111?style=flat-square" alt="Tivrin Live MCP" />
 </p>
@@ -42,8 +42,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Thu, 31 Dec 2026 12:39:31 UTC`
-- **Live verified roles in this README:** **235** across **176** employers
+- **Last synced:** `Fri, 01 Jan 2027 13:06:22 UTC`
+- **Live verified roles in this README:** **248** across **188** employers
 - **Explore regional hubs:** [Remote Worldwide](https://tivrin.com/remote) · [UAE](https://tivrin.com/ae/jobs) · [Saudi Arabia](https://tivrin.com/sa/jobs) · [Qatar](https://tivrin.com/qa/jobs) · [Global Overseas Hub](https://tivrin.com/overseas) · [India Fresher & Off-Campus Board](https://github.com/Tivrin/india-fresher-off-campus-jobs-2026)
 
 | Region / Track | Open Roles | Focus |
@@ -51,8 +51,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | [Remote Worldwide — Engineering, AI & Data](#remote-worldwide--engineering-ai--data) | **55** | Work-from-anywhere software, backend, frontend, DevOps, security, AI/ML, and data engineering roles open across borders. |
 | [Remote Worldwide — Product, Design, Finance & GTM](#remote-worldwide--product-design-finance--gtm) | **55** | Remote-first product management, design, marketing, sales, finance, customer success, and operations roles open globally. |
 | [UAE (Dubai & Abu Dhabi)](#uae-dubai--abu-dhabi) | **60** | Verified technology, engineering, finance, consulting, product, and corporate roles across Dubai and Abu Dhabi (expat & visa-eligible). |
-| [Saudi Arabia, Qatar & Wider GCC](#saudi-arabia-qatar--wider-gcc) | **15** | Verified tech, engineering, finance, project management, and strategy openings in Riyadh, Jeddah, Doha, Muscat, and Manama. |
-| [International — US, UK, Europe & Singapore](#international--us-uk-europe--singapore) | **50** | Verified roles across the United States, United Kingdom, Germany, Singapore, Canada, and Australia — including visa-sponsored openings. |
+| [Saudi Arabia, Qatar & Wider GCC](#saudi-arabia-qatar--wider-gcc) | **34** | Verified tech, engineering, finance, project management, and strategy openings in Riyadh, Jeddah, Doha, Muscat, and Manama. |
+| [International — US, UK, Europe & Singapore](#international--us-uk-europe--singapore) | **44** | Verified roles across the United States, United Kingdom, Germany, Singapore, Canada, and Australia — including visa-sponsored openings. |
 
 ---
 
@@ -79,60 +79,60 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Roblox** | Technical Developer Support Specialist, Jumpstart (Part-Time Contract) | Remote, Worldwide | Worldwide · Visa · $50–$55/hr | Dec 30 | [Apply →](https://tivrin.com/jobs/technical-developer-support-specialist-jumpstart-part-time-contract-roblox-remote-3111365) |
-| **Lyft** | Software Engineer | Remote, Worldwide | Worldwide · $138k–$162k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/software-engineer-lyft-san-francisco-3003548) |
+| **Lyft** | Software Engineer | Remote, Worldwide | Worldwide · $138k–$160k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/software-engineer-lyft-new-york-3003547) |
 | **Lyft** | Analytics Lead | Remote, Worldwide | Worldwide · $118k–$149k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/analytics-lead-lyft-san-francisco-3003543) |
 | **Lyft** | Analytics Manager | Remote, Worldwide | Worldwide · $138k–$203k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/analytics-manager-lyft-new-york-3003544) |
 | **Ocado Group** | Junior Software Engineer (Maternity Cover) | Remote, Worldwide | Worldwide · €150/day | Dec 23 | [Apply →](https://tivrin.com/jobs/junior-software-engineer-maternity-cover-ocado-group-sofia-2447039) |
-| **Resend** | Backend Engineer, Trust and Safety | Remote, Worldwide | Remote · $165k–$220k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/backend-engineer-trust-and-safety-resend-remote-3196328) |
 | **Mewssystems** | Solutons Architect APAC | Remote, Worldwide | Worldwide · A$160k–195k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/solutons-architect-apac-mewssystems-remote-2453283) |
 | **Buildkite** | Manager, Solutions Architecture | Remote, Worldwide | Worldwide · $230k/yr | Dec 21 | [Apply →](https://tivrin.com/jobs/manager-solutions-architecture-buildkite-remote-2461736) |
-| **Juniper Square** | Staff Software Engineer, Application Security | Remote, Worldwide | Remote · $225k–$265k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/staff-software-engineer-application-security-juniper-square-remote-3082554) |
 | **Go Nimbly** | RevOps Solutions Architect | Remote, Worldwide | Remote · $140k–$160k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/revops-solutions-architect-go-nimbly-new-york-2842439) |
 | **Mattermost** | Senior Software Engineer, GTM Engineering | Remote, Worldwide | Worldwide · $165.7k–$244.8k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-gtm-engineering-mattermost-remote-2467613) |
 | **Cohere** | Senior Software Engineer, North Foundation | Remote, Worldwide | Remote · $75/hr | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-north-foundation-cohere-berlin-2490418) |
 | **LangChain** | Senior Software Engineer, Database Reliability | Remote, Worldwide | Remote · $185k–$250k/yr | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-database-reliability-langchain-new-york-2504843) |
 | **The Agency Fund** | Senior Software Engineer | Remote, Worldwide | Worldwide | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-the-agency-fund-remote-3194761) |
-| **Censys** | Security Researcher - Rapid Response | Remote, Worldwide | Remote · $125k/yr | Dec 24 | [Apply →](https://tivrin.com/jobs/security-researcher-rapid-response-censys-remote-2463083) |
 | **Paveakatroveinformationtechnologies** | Senior Solutions Consultant | Remote, Worldwide | Worldwide · $190/day | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-solutions-consultant-paveakatroveinformationtechnologies-san-francisco-w0-2817783) |
 | **Leantechniques** | Front End Engineer - React | Remote, Worldwide | Worldwide · $80k–$120k/yr | Dec 16 | [Apply →](https://tivrin.com/jobs/front-end-engineer-react-leantechniques-remote-2292631) |
-| **Whitecircle** | AI Red Team Engineer | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-red-team-engineer-whitecircle-remote-2990281) |
 | **Synthesia** | Director of Cloud Infrastructure | Remote, Worldwide | Remote · £200k/yr | Dec 23 | [Apply →](https://tivrin.com/jobs/director-of-cloud-infrastructure-synthesia-remote-2306103) |
 | **Conga** | Staff Data Engineer | Remote, Worldwide | Remote · $159.1k–$229.9k/yr | Dec 23 | [Apply →](https://tivrin.com/jobs/staff-data-engineer-conga-remote-2384730) |
-| **Mapon** | Information Security Lead \| remote (EU) | Remote, Worldwide | Remote · From €5,000/mo | Dec 23 | [Apply →](https://tivrin.com/jobs/information-security-lead-remote-eu-mapon-remote-2288240) |
-| **Resend** | Data Engineer | Remote, Worldwide | Remote · $160k–$200k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-resend-remote-2383559) |
-| **Lancedb** | Senior Software Engineer, Control Plane | Remote, Worldwide | Remote · $180k–$250k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-control-plane-lancedb-remote-2429616) |
-| **Resend** | Software Engineer | Remote, Worldwide | Remote · $140k–$200k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/software-engineer-resend-remote-2383561) |
+| **Capture One** | Software Developer, Data & Integrations | Remote, Worldwide | Worldwide | Dec 28 | [Apply →](https://tivrin.com/jobs/software-developer-data-and-integrations-captureone-athens-w4-3236502) |
 | **Fivetran** | Manager, Cloud Onboarding Architects | Remote, Worldwide | Remote · $177.8k–$222.3k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/manager-cloud-onboarding-architects-fivetran-remote-2351153) |
-| **RevenueCat** | Director of Data Science | Remote, Worldwide | Remote · $317k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/director-of-data-science-revenuecat-remote-2383414) |
 | **ITS** | Senior Developer (Remote) | Remote, Worldwide | Worldwide · $25/hr | Dec 11 | [Apply →](https://tivrin.com/jobs/senior-developer-remote-its-remote-1693560) |
-| **Mirai** | Analyst Functional Python | Remote, Worldwide | Worldwide | Dec 23 | [Apply →](https://tivrin.com/jobs/analyst-functional-python-mirai-remote-2994542) |
 | **Grafana Labs** | Senior Observability Architect \| UK \| Remote | Remote, Worldwide | Remote · £124k–£148k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/senior-observability-architect-uk-remote-grafana-labs-remote-2279854) |
 | **Grafana Labs** | Senior Observability Architect \| Netherlands \| Remote | Remote, Worldwide | Remote · €136k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/senior-observability-architect-netherlands-remote-grafana-labs-remote-2279853) |
 | **Grafana Labs** | Senior Observability Architect \| Germany \| Remote | Remote, Worldwide | Remote · €140k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/senior-observability-architect-germany-remote-grafana-labs-remote-2279852) |
-| **Mirai** | Analyst -Consultant Tech Python | Remote, Worldwide | Worldwide | Dec 23 | [Apply →](https://tivrin.com/jobs/analyst-consultant-tech-python-mirai-remote-2994541) |
+| **Mirai** | Analyst Functional Python | Remote, Worldwide | Worldwide | Dec 23 | [Apply →](https://tivrin.com/jobs/analyst-functional-python-mirai-remote-2994542) |
 | **Appnovation** | Senior AWS Developer | Remote, Worldwide | Remote | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-aws-developer-appnovation-new-york-3194066) |
 | **Leantechniques** | Angular Engineer | Remote, Worldwide | Worldwide | Dec 23 | [Apply →](https://tivrin.com/jobs/angular-engineer-leantechniques-remote-2292630) |
 | **Verve** | Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract) | Remote, Worldwide | Worldwide | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-full-stack-engineer-verve-for-advertisers-vfa-contract-verve-remote-3194445) |
 | **Nortal** | (1654) Senior AEP Developer | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/1654-senior-aep-developer-nortal-remote-3088058) |
 | **Nortal** | (1653) Senior Fullstack Engineer (.NET) | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/1653-senior-fullstack-engineer-net-nortal-remote-3088057) |
-| **Nortal** | (1652) Senior DevOps Engineer | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/1652-senior-devops-engineer-nortal-remote-3088056) |
 | **Oneleet** | Security Program Team Lead | Remote, Worldwide | Remote · $120k–$160k/yr | Dec 16 | [Apply →](https://tivrin.com/jobs/security-program-team-lead-oneleet-remote-2433750) |
 | **Valtech** | Data Engineer | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/data-engineer-valtech-remote-2986542) |
-| **Telnyx** | Senior Dataplane Engineer, VPP / DPU (Security Network) | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-dataplane-engineer-vpp-dpu-security-network-telnyx-london-3001176) |
-| **FINN** | Senior Security Engineer - Detection & Response (m/f/x) | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-security-engineer-detection-and-response-m-f-x-finn-remote-2990216) |
-| **Growetalents** | Senior Manual QA Engineer | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-manual-qa-engineer-growetalents-remote-2995367) |
 | **CodeRoad** | Senior Software Engineer (Java & Agentic AI) | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-java-and-agentic-ai-coderoad-remote-2974174) |
-| **Stream** | Staff Software Engineer, Infrastructure | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/staff-software-engineer-infrastructure-stream-amsterdam-2980067) |
-| **Ruby Labs** | Senior Backend Engineer | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-backend-engineer-ruby-labs-remote-2978779) |
 | **Aptible** | Senior Platform Engineer | Remote, Worldwide | Remote · $160k–$210k/yr | Dec 14 | [Apply →](https://tivrin.com/jobs/senior-platform-engineer-aptible-remote-2834991) |
-| **Gr8_tech** | Middle QA Engineer (with Payment/Fintech experience) | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/middle-qa-engineer-with-payment-fintech-experience-gr8-tech-remote-2841099) |
-| **Gr8_tech** | Manual QA Engineer (with Payments/Fintech Experience) | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/manual-qa-engineer-with-payments-fintech-experience-gr8-tech-remote-2841098) |
-| **LangChain** | Senior Software Engineer, Database Query Performance (SmithDB) | Remote, Worldwide | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-database-query-performance-smithdb-langchain-remote-2807633) |
 | **InTalent Asia** | Infrastructure Solution Architect | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/infrastructure-solution-architect-intalent-asia-remote-2591828) |
+| **Codea IT** | Sr. Dot Net Engineer | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/sr-dot-net-engineer-codea-it-remote-2533927) |
+| **Cube Dev** | Solutions Architect | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/solutions-architect-cube-dev-san-francisco-2542147) |
 | **Codea IT** | iOS Developer | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/ios-developer-codea-it-remote-2533928) |
 | **hireworks.io** | Team Lead - Events Platform | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/team-lead-events-platform-hireworks-io-bras-lia-2547337) |
 | **Cube Dev** | Platform Engineer | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/platform-engineer-cube-dev-san-francisco-2542148) |
-| **Fluenttech/E5.00E** | QA Automation Engineer | Remote, Worldwide | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/qa-automation-engineer-fluenttech-e5-00e-remote-2809710) |
+| **Canonical** | Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-remote-2297665) |
+| **Pippintitle** | Senior Backend / Integrations Engineer | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-backend-integrations-engineer-pippintitle-remote-2477618) |
+| **Pippintitle** | Senior Database / Data Migration Engineer (PostgreSQL) | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-database-data-migration-engineer-postgresql-pippintitle-remote-2477619) |
+| **Pippintitle** | Senior Frontend Engineer (Angular, TypeScript) | Remote, Worldwide | Worldwide | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-frontend-engineer-angular-typescript-pippintitle-remote-2477620) |
+| **ADI Group** | Lead Software Engineer (Full Stack) | Remote, Worldwide | Worldwide | Dec 17 | [Apply →](https://tivrin.com/jobs/lead-software-engineer-full-stack-adi-group-bangkok-2452439) |
+| **ADI Group** | Principal Software Engineer (Full Stack) | Remote, Worldwide | Worldwide | Dec 17 | [Apply →](https://tivrin.com/jobs/principal-software-engineer-full-stack-adi-group-bangkok-2452438) |
+| **Kissmyapps** | Payment Backend Lead | Remote, Worldwide | Remote | Dec 25 | [Apply →](https://tivrin.com/jobs/payment-backend-lead-kissmyapps-remote-2533441) |
+| **ADI Group** | Senior Software Engineer (Full Stack) | Remote, Worldwide | Worldwide | Dec 17 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-full-stack-adi-group-bangkok-2452422) |
+| **Truveta** | Senior Applied Research Scientist – Maternal & Child Health | Remote, Worldwide | Remote · $158k–$175k/yr | Dec 17 | [Apply →](https://tivrin.com/jobs/senior-applied-research-scientist-maternal-and-child-health-truveta-seattle-2352973) |
+| **Ruby Labs** | Senior Data Analyst | Remote, Worldwide | Remote | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-ruby-labs-remote-2512245) |
+| **Fundamental** | Software Engineer, ML | Remote, Worldwide | Remote | Dec 25 | [Apply →](https://tivrin.com/jobs/software-engineer-ml-fundamental-barcelona-2519448) |
+| **Kate Worthington** | Senior DevOps Engineer: Strong Ansible Skill | Remote, Worldwide | Worldwide | Dec 16 | [Apply →](https://tivrin.com/jobs/senior-devops-engineer-strong-ansible-skill-kate-worthington-bangkok-2316075) |
+| **Mapon** | Senior Data Engineer \| remote (EU) | Remote, Worldwide | Remote · From €4,500/mo | Dec 10 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-remote-eu-mapon-remote-1603513) |
+| **Kate Worthington** | Business Analyst: Junior Level (Open to any Nationalities) | Remote, Worldwide | Worldwide | Dec 16 | [Apply →](https://tivrin.com/jobs/business-analyst-junior-level-open-to-any-nationalities-kate-worthington-bangkok-2315655) |
+| **AG1** | Senior Data Analyst, International | Remote, Worldwide | Remote · €67k–€84k/yr | Dec 11 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-international-ag1-remote-1791191) |
+| **Kate Worthington** | Full Stack Developer - Python Go (Freelance - 6 Months Contract) | Remote, Worldwide | Worldwide | Dec 16 | [Apply →](https://tivrin.com/jobs/full-stack-developer-python-go-freelance-6-months-contract-kate-worthington-remote-2315009) |
+| **PradeepIT Consulting Services** | .NET Developer with React and OCI | Remote, Worldwide | Worldwide | Dec 16 | [Apply →](https://tivrin.com/jobs/net-developer-with-react-and-oci-pradeepit-consulting-services-remote-2288591) |
 
 <p align="right"><a href="#global-remote--uaegcc-jobs-2026">↑ Back to top</a></p>
 
@@ -144,61 +144,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Claimsorted** | Founding Community & Events Manager - London | Remote, Worldwide | Worldwide · £60k–£80k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/founding-community-and-events-manager-london-claimsorted-london-3216130) |
 | **Appfire** | US Tax Reporting & Compliance Manager | Remote, Worldwide | Worldwide · $107.1k–$153k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/us-tax-reporting-and-compliance-manager-appfire-remote-3110198) |
 | **Appfire** | Transfer Pricing Senior Manager - Global Tax Team | Remote, Worldwide | Worldwide · $128.8k–$184k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/transfer-pricing-senior-manager-global-tax-team-appfire-remote-3110197) |
-| **Appfire** | Senior Solution Engineer (Presales)- Atlassian Ecosystem | Remote, Worldwide | Worldwide · $129.5k–$185k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-solution-engineer-presales-atlassian-ecosystem-appfire-remote-2986639) |
 | **Lyft** | Data Scientist | Remote, Worldwide | Worldwide · $130k–$172k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/data-scientist-lyft-seattle-3003545) |
-| **Fieldguide** | Senior Account-Based Marketing (ABM) Manager | Remote, Worldwide | Worldwide · $160k–$180k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-account-based-marketing-abm-manager-fieldguide-remote-2840903) |
+| **Appfire** | Senior Solution Engineer (Presales)- Atlassian Ecosystem | Remote, Worldwide | Worldwide · $129.5k–$185k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-solution-engineer-presales-atlassian-ecosystem-appfire-remote-2986639) |
+| **Netlify** | Principal Corporate Counsel | Remote, Worldwide | Worldwide · $226k–$306k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/principal-corporate-counsel-netlify-remote-3205683) |
+| **Skilled Wound Care** | Physician - Home Visits | Remote, Worldwide | Worldwide · $50–$150/day | Dec 30 | [Apply →](https://tivrin.com/jobs/physician-home-visits-skilled-wound-care-los-angeles-3214724) |
+| **Modern Family Law** | Senior Attorney | Remote, Worldwide | Worldwide · $170k–$298.2k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-attorney-modern-family-law-mclean-3284752) |
+| **Modern Family Law** | Associate Attorney | Remote, Worldwide | Worldwide · $120k–$170.6k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/associate-attorney-modern-family-law-mclean-3284748) |
+| **Donorbox** | Business Automation Engineer | Remote, Worldwide | Remote · $52.2k–$63.8k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/business-automation-engineer-donorbox-remote-3277714) |
+| **ŌURA** | Accounts Receivable Manager | Remote, Worldwide | Remote · $150k–$177k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/accounts-receivable-manager-ura-remote-3213639) |
 | **EXL** | CRM / Triage Representative | Remote, Worldwide | Worldwide · $15–$25/hr | Dec 30 | [Apply →](https://tivrin.com/jobs/crm-triage-representative-exl-remote-3125756) |
+| **Resend** | Backend Engineer, Trust and Safety | Remote, Worldwide | Remote · $165k–$220k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/backend-engineer-trust-and-safety-resend-remote-3196328) |
+| **Home Genius Exteriors** | Sales Recruiter | Remote, Worldwide | Worldwide · $17.50–$20/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/sales-recruiter-home-genius-exteriors-cleveland-2838414) |
+| **Home Genius Exteriors** | Entry Level Recruiter | Remote, Worldwide | Worldwide · $17.50–$20/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/entry-level-recruiter-home-genius-exteriors-pittsburgh-2838412) |
 | **Flodesk** | Staff Product Manager, Marketing Insights | Remote, Worldwide | Worldwide · $180k–$235k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/staff-product-manager-marketing-insights-flodesk-remote-2465041) |
 | **Flodesk** | Staff Product Manager, Commerce | Remote, Worldwide | Worldwide · $180k–$235k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/staff-product-manager-commerce-flodesk-remote-2465040) |
 | **Flodesk** | Product Lead, Growth | Remote, Worldwide | Worldwide · $180k–$235k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/product-lead-growth-flodesk-remote-2465036) |
-| **Customerio** | Senior Demand Generation Manager, Post Sales - Q42026 - 730 | Remote, Worldwide | Remote · $140k–$165k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-demand-generation-manager-post-sales-q42026-730-customerio-remote-2985477) |
+| **Juniper Square** | Staff Software Engineer, Application Security | Remote, Worldwide | Remote · $225k–$265k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/staff-software-engineer-application-security-juniper-square-remote-3082554) |
 | **Dtact** | Fullstack Data Engineer | Remote, Worldwide | Remote · €55k–€85k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/fullstack-data-engineer-dtact-remote-2995363) |
+| **Customerio** | Senior Demand Generation Manager, Post Sales - Q42026 - 730 | Remote, Worldwide | Remote · $140k–$165k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-demand-generation-manager-post-sales-q42026-730-customerio-remote-2985477) |
 | **Customerio** | Contract Accounting Manager | Remote, Worldwide | Remote · $75–$90/hr | Dec 29 | [Apply →](https://tivrin.com/jobs/contract-accounting-manager-customerio-remote-2972997) |
 | **Axiom Talent Platform** | Legal Operations Analyst | Remote, Worldwide | Remote · $71.3k–$309.8k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/legal-operations-analyst-axiom-talent-platform-remote-2970251) |
 | **Brightnetwork** | Senior B2B Marketing Manager | Remote, Worldwide | Worldwide · £60k–£70k/yr | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-b2b-marketing-manager-brightnetwork-london-w0-2755022) |
 | **Truveta** | Integrated Digital Marketing Manager | Remote, Worldwide | Worldwide · $140k–$150k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/integrated-digital-marketing-manager-truveta-seattle-2352972) |
+| **DoiT** | Staff Software Engineer | Remote, Worldwide | Worldwide | Dec 31 | [Apply →](https://tivrin.com/jobs/staff-software-engineer-doit-remote-3204490) |
 | **Enveritas** | Product Manager, Data Platform | Remote, Worldwide | Worldwide · $135k–$155k/yr | Dec 17 | [Apply →](https://tivrin.com/jobs/product-manager-data-platform-enveritas-remote-2464476) |
 | **Wing Assistant** | Senior Bilingual Digital Marketing Specialist (Paid Social & Performance… | Remote, Worldwide | Remote · $1,700–$2,100/mo | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-bilingual-digital-marketing-specialist-paid-social-and-performance-marketing-21450-wing-assistant-remote-3129124) |
-| **Growetalents** | Lead VIP Account Manager | Remote, Worldwide | Worldwide | Dec 30 | [Apply →](https://tivrin.com/jobs/lead-vip-account-manager-growetalents-remote-3097086) |
 | **Paveakatroveinformationtechnologies** | Product Manager, Data Platform | Remote, Worldwide | Worldwide · $190/day | Dec 16 | [Apply →](https://tivrin.com/jobs/product-manager-data-platform-paveakatroveinformationtechnologies-krak-w-w0-2428978) |
 | **Busuu** | Freelance Italian Teacher - Remote | Remote, Worldwide | Remote · A$14/hr | Dec 29 | [Apply →](https://tivrin.com/jobs/freelance-italian-teacher-remote-busuu-mexico-city-2987793) |
 | **Busuu** | Freelance Portuguese Teacher - Remote | Remote, Worldwide | Remote · A$13/hr | Dec 29 | [Apply →](https://tivrin.com/jobs/freelance-portuguese-teacher-remote-busuu-mexico-city-2987792) |
 | **Minitab** | Senior Account Executive - Enterprise Sales | Remote, Worldwide | Remote · $125k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-account-executive-enterprise-sales-minitab-remote-3088036) |
-| **Clipboard** | Benefits Administrator | Remote, Worldwide | Remote · $73k–$95k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/benefits-administrator-clipboard-remote-3005752) |
 | **Welo Global** | English to Bulgarian Review Lead for UI, Marketing & Product Content | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/english-to-bulgarian-review-lead-for-ui-marketing-and-product-content-welo-global-dubai-2997212) |
+| **Growetalents** | Lead VIP Account Manager | Remote, Worldwide | Worldwide | Dec 30 | [Apply →](https://tivrin.com/jobs/lead-vip-account-manager-growetalents-remote-3097086) |
+| **Clipboard** | Benefits Administrator | Remote, Worldwide | Remote · $73k–$95k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/benefits-administrator-clipboard-remote-3005752) |
+| **Whitecircle** | AI Red Team Engineer | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-red-team-engineer-whitecircle-remote-2990281) |
 | **Growetalents** | CRM & Retention Lead | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/crm-and-retention-lead-growetalents-remote-2995366) |
 | **Growetalents** | Brand SMM Lead | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/brand-smm-lead-growetalents-remote-2995365) |
 | **Robotsandpencils** | Sr. AI Product Manager, Retail | Remote, Worldwide | Remote · $39k/yr | Dec 23 | [Apply →](https://tivrin.com/jobs/sr-ai-product-manager-retail-robotsandpencils-bogot-2471753) |
+| **FYUL** | Senior Digital Designer, FYUL Brand | Remote, Worldwide | Remote · €2,900–€3,300/mo | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-digital-designer-fyul-brand-fyul-riga-2484761) |
+| **Contactmonkey** | Campaign Marketing Manager | Remote, Worldwide | Worldwide · C$120k–150k/yr | Dec 16 | [Apply →](https://tivrin.com/jobs/campaign-marketing-manager-contactmonkey-toronto-2476336) |
 | **Ovoko** | Documentation & Workflow Manager | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/documentation-and-workflow-manager-ovoko-vilnius-2979075) |
-| **Sardine** | Fraud Ops Analyst | Remote, Worldwide | Remote · $95k–$120k/yr | Dec 23 | [Apply →](https://tivrin.com/jobs/fraud-ops-analyst-sardine-remote-2479830) |
+| **Hunters International Sdn Bhd** | Digital Marketing Specialist | Remote, Worldwide | Worldwide · MYR 4,000–5,000/mo | Dec 20 | [Apply →](https://tivrin.com/jobs/digital-marketing-specialist-hunters-international-sdn-bhd-kuala-lumpur-2591153) |
 | **Counterpart** | Director, General Liability | Remote, Worldwide | Worldwide · $200k–$260k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/director-general-liability-counterpart-remote-2288560) |
-| **Rwazi** | Counsel, Data Licensing and Monetization | Remote, Worldwide | Worldwide | Dec 25 | [Apply →](https://tivrin.com/jobs/counsel-data-licensing-and-monetization-rwazi-remote-2522869) |
+| **Oneractive** | Sourcing & Production Specialist | Remote, Worldwide | Worldwide | Dec 31 | [Apply →](https://tivrin.com/jobs/sourcing-and-production-specialist-oneractive-london-3212355) |
+| **Oneractive** | Junior Sourcing & Production Specialist | Remote, Worldwide | Worldwide | Dec 31 | [Apply →](https://tivrin.com/jobs/junior-sourcing-and-production-specialist-oneractive-london-3212354) |
 | **Nttdatausa** | Business Analyst / Scrum Master | Remote, Worldwide | Remote · $20/hr | Dec 19 | [Apply →](https://tivrin.com/jobs/business-analyst-scrum-master-nttdatausa-remote-2453715) |
+| **Smartestenergy** | Spot Trader | Remote, Worldwide | Worldwide · Up to £70k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/spot-trader-smartestenergy-london-2417687) |
+| **Horace Mann - Agent Opportunities** | Insurance Producer - St Paul, MN | Remote, Worldwide | Worldwide | Dec 31 | [Apply →](https://tivrin.com/jobs/insurance-producer-st-paul-mn-horace-mann-agent-opportunities-st-paul-3219280) |
 | **Grupo QuintoAndar** | Grupo QuintoAndar \| Head of FR Experience Strategy | Remote, Worldwide | Worldwide | Dec 30 | [Apply →](https://tivrin.com/jobs/grupo-quintoandar-head-of-fr-experience-strategy-grupo-quintoandar-s-o-paulo-3114169) |
 | **ASG** | Product Manager | Remote, Worldwide | Remote · €90k–€100k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/product-manager-asg-remote-2462276) |
 | **Horace Mann - Agent Opportunities** | Insurance Producer - Bemidji, MN | Remote, Worldwide | Worldwide | Dec 30 | [Apply →](https://tivrin.com/jobs/insurance-producer-bemidji-mn-horace-mann-agent-opportunities-little-rock-3082641) |
 | **Horace Mann - Agent Opportunities** | Insurance Agent - Baldwin Park, CA | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/insurance-agent-baldwin-park-ca-horace-mann-agent-opportunities-baldwin-park-2995314) |
-| **Welo Global** | German to Swiss French - Life Sciences Linguist | Remote, Worldwide | Worldwide | Dec 29 | [Apply →](https://tivrin.com/jobs/german-to-swiss-french-life-sciences-linguist-welo-global-zurich-2984868) |
 | **Sourcegraph** | Field Marketing Manager [IC3] | Remote, Worldwide | Worldwide | Dec 24 | [Apply →](https://tivrin.com/jobs/field-marketing-manager-ic3-sourcegraph-remote-2490228) |
-| **ŌURA** | Business Manager, Product Pricing & Forecasting | Remote, Worldwide | Remote · $151k–$178k/yr | Dec 17 | [Apply →](https://tivrin.com/jobs/business-manager-product-pricing-and-forecasting-ura-remote-2435178) |
-| **Circle** | Senior Events Manager | Remote, Worldwide | Worldwide | Dec 23 | [Apply →](https://tivrin.com/jobs/senior-events-manager-circle-remote-2295504) |
-| **Bybit** | EU Product Operations Expert - Assets & Liquidity | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/eu-product-operations-expert-assets-and-liquidity-bybit-remote-2988236) |
-| **Planful** | Account Manager | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/account-manager-planful-remote-2987056) |
-| **Nortal** | (1651) Senior QA Engineer | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/1651-senior-qa-engineer-nortal-remote-3088055) |
-| **Simetrik** | Talent Acquisition Manager | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/talent-acquisition-manager-simetrik-remote-3083579) |
-| **Ruby Labs** | Head of Product | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/head-of-product-ruby-labs-remote-3005833) |
-| **Truelogic** | Senior Data Engineer (TypeScript) - Real Estate | Remote, Worldwide | Remote | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-typescript-real-estate-truelogic-remote-3002706) |
-| **The Global Talent Co** | Ecommerce Operations Analyst | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/ecommerce-operations-analyst-the-global-talent-co-remote-2990231) |
-| **Contentstack** | Sr. Product Manager | Remote, Worldwide | Remote · $170k–$190k/yr | Dec 16 | [Apply →](https://tivrin.com/jobs/sr-product-manager-contentstack-remote-2385154) |
-| **Supabase** | Senior Product Designer | Remote, Worldwide | Worldwide | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-product-designer-supabase-remote-2297504) |
-| **The Agency Fund** | Events & Logistics Manager | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/events-and-logistics-manager-the-agency-fund-remote-2977404) |
-| **Linear** | Growth Marketing Manager, Programs | Remote, Worldwide | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/growth-marketing-manager-programs-linear-remote-2835102) |
-| **Cross Border Talents** | Lead Product Designer AI | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/lead-product-designer-ai-cross-border-talents-amsterdam-2795153) |
-| **Cross Border Talents** | Senior Digital Product Designer with AI experience | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/senior-digital-product-designer-with-ai-experience-cross-border-talents-paris-2795094) |
-| **Cross Border Talents** | Senior AI Product Designer | Remote, Worldwide | Worldwide | Dec 20 | [Apply →](https://tivrin.com/jobs/senior-ai-product-designer-cross-border-talents-madrid-2795093) |
-| **Bitmovin** | Interim Marketing Director (Maternity Cover) - 6 months | Remote, Worldwide | Remote · £650–£850/day | Dec 18 | [Apply →](https://tivrin.com/jobs/interim-marketing-director-maternity-cover-6-months-bitmovin-london-2462629) |
+| **AutoScale Ventures** | Growth Marketing Specialist, Philippines | Remote, Worldwide | Worldwide · PHP 40,000–50,000/mo | Dec 15 | [Apply →](https://tivrin.com/jobs/growth-marketing-specialist-philippines-autoscale-ventures-manila-2200807) |
 
 <p align="right"><a href="#global-remote--uaegcc-jobs-2026">↑ Back to top</a></p>
 
@@ -210,66 +210,66 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Tedafunded** | Senior Back-End Software Engineer | Dubai, UAE | Visa · AED 5,000–6,500/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-back-end-software-engineer-tedafunded-dubai-w4-3500925) |
-| **XAD Technologies** | Health and Safety Lead | Abu Dhabi, UAE | Visa · AED 3,500–4,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/health-and-safety-lead-xad-technologies-abu-dhabi-w4-3493701) |
+| **Applydubai** | Junior Engineer (Product Development) | Sharjah, Dubai, UAE | Visa · AED 3,000–5,000/mo · Tax-free | Dec 31 | [Apply →](https://tivrin.com/jobs/junior-engineer-product-development-applydubaijob-com-sharjah-w4-3618134) |
+| **CARMA** | Senior Oracle Forms 14c Developer | Dubai, UAE | Visa · AED 16,000–21,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-oracle-forms-14c-developer-carma-dubai-w4-3621285) |
+| **Leap29** | DST Engineer Abu Dhabi, UAE | Abu Dhabi, UAE | Visa · $200–$350/day | Dec 30 | [Apply →](https://tivrin.com/jobs/dst-engineer-abu-dhabi-uae-leap29-abu-dhabi-w4-3494926) |
 | **Naffco** | Project Manager (Fire Protection Systems) | Dubai, UAE | Visa · AED 8,000–12,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/project-manager-fire-protection-systems-naffco-dubai-w4-3492795) |
-| **Applydubai** | Product Manager – Automotive | Dubai, UAE | Visa · AED 18,000–28,000/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/product-manager-automotive-applydubaijob-com-dubai-w4-3458786) |
-| **Naffco** | Costing & Estimation Officer (Personal Protective Equipment) | Dubai, UAE | Visa · AED 3,500–4,500/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/costing-and-estimation-officer-personal-protective-equipment-naffco-dubai-w4-3496914) |
-| **BUY Bulk Goods Wholesalers CO** | Senior Accountant (BUY BULK GOODS WHOLESALERS CO. LLC) | Dubai, UAE | Visa · AED 5,000/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-accountant-buy-bulk-goods-wholesalers-co-llc-buy-bulk-goods-wholesalers-co-dubai-w8-4063038) |
-| **Employer not named (GCC Recruitments UAE)** | General Accountant | Dubai, UAE | Visa · AED 4,500/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/general-accountant-employer-not-named-gcc-recruitments-uae-dubai-w8-4063052) |
-| **Applydubai** | Senior Accountant – Jewellery Industry | Dubai, UAE | Visa · AED 8,000/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-accountant-jewellery-industry-applydubaijob-com-dubai-w4-3458777) |
-| **Applydubai** | General Accountant | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/general-accountant-applydubaijob-com-dubai-w4-3458778) |
-| **Laila's Candy & Events** | Accounts Assistant (Laila's Candy & Events) | Dubai, UAE | Visa · AED 3,500/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/accounts-assistant-laila-s-candy-and-events-laila-s-candy-and-events-dubai-w8-4063316) |
-| **KADRIS Industries** | Accountant (KADRIS Industries) | Dubai, UAE | Visa · AED 6,000/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/accountant-kadris-industries-kadris-industries-dubai-w8-4063318) |
+| **Employer not named (9am.works)** | Network & Infrastructure Project Manager – Dubai B2B Contract | Dubai, UAE | Hybrid · AED 28,000–30,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/network-and-infrastructure-project-manager-dubai-b2b-contract-employer-not-named-9am-works-dubai-w11-2860451) |
+| **Anduril** | Senior Robotics Software Engineer, Payload Integration | Abu Dhabi, UAE | AED 220,000–292,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-robotics-software-engineer-payload-integration-anduril-abu-dhabi-w4-3583111) |
 | **Tormac Marine** | ETO FOR VESSEL | Remote, UAE | Remote · Visa · AED 1,500/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/eto-for-vessel-tormac-marine-abu-dhabi-w4-3507857) |
-| **Black & Grey HR** | Project Director Contracting | Dubai, UAE | Visa · AED 60,000–70,000/mo · Tax-free | Dec 30 | [Apply →](https://tivrin.com/jobs/project-director-contracting-black-and-grey-hr-dubai-w4-3526735) |
-| **Arklab AI** | AI Product Manager | Remote, UAE | Remote · Visa · AED 38,000–40,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/ai-product-manager-arklab-ai-dubai-w8-4076858) |
-| **Tabby** | Senior Product Manager | Dubai, UAE | Visa · $18/hr | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-product-manager-tabby-dubai-2835121) |
-| **Bybit** | Data Analyst Lead | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/data-analyst-lead-bybit-abu-dhabi-w4-3541238) |
+| **Ebury** | Business Developer | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/business-developer-ebury-dubai-3213120) |
+| **Cbd/14.007** | Senior Relationship Manager, Corporate Banking | Dubai, UAE | Visa | Jan 1 | [Apply →](https://tivrin.com/jobs/senior-relationship-manager-corporate-banking-cbd-14-007-dubai-3284449) |
+| **Cbd/14.007** | Senior Relationship Manager, Islamic Banking | Dubai, UAE | Visa | Jan 1 | [Apply →](https://tivrin.com/jobs/senior-relationship-manager-islamic-banking-cbd-14-007-dubai-3284450) |
+| **Cbd/14.007** | Relationship Manager, Emerging Corporates | Abu Dhabi, UAE | Visa | Jan 1 | [Apply →](https://tivrin.com/jobs/relationship-manager-emerging-corporates-cbd-14-007-abu-dhabi-3284448) |
+| **Rak Bank** | Dialer Management Lead | Ras Al Khaimah, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/dialer-management-lead-rak-bank-united-arab-emirates-3216229) |
+| **Mirage** | Finance Business Partner (FP & A) | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-business-partner-fp-and-a-mirage-dubai-3215737) |
+| **AccorHotel** | Finance Clerk (5 Months Contract) | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-clerk-5-months-contract-accorhotel-dubai-3213287) |
+| **ADIB** | Senior Manager - Financial Planning & Analysis | Abu Dhabi, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-manager-financial-planning-and-analysis-adib-united-arab-emirates-3212903) |
+| **Ehjd** | VP & Head of Product Business Unit Control | Abu Dhabi, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/vp-and-head-of-product-business-unit-control-ehjd-abu-dhabi-3205786) |
+| **Cisco** | Splunk Professional Services Consultant - Security | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/splunk-professional-services-consultant-security-cisco-dubai-3205533) |
+| **Al Tayer Group** | Senior Project Manager | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-project-manager-al-tayer-group-united-arab-emirates-3212908) |
+| **EDGE Group** | Engineer II - AIP (Special Programs) - Emirati Talent | Abu Dhabi, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/engineer-ii-aip-special-programs-emirati-talent-edge-group-united-arab-emirates-3225973) |
+| **Iota Group** | NWP Instrument Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/nwp-instrument-engineer-iota-group-dubai-3109376) |
+| **EDGE Group** | Senior Product Engineer | UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-product-engineer-edge-group-united-arab-emirates-3102629) |
+| **Alba Motors L.l.c** | Finance & Insurance (F&I) Agent – Automotive Showroom | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-and-insurance-fandi-agent-automotive-showroom-alba-motors-l-l-c-dubai-w5-2599406) |
 | **Americana Restaurants** | Finance Coordinator.Finance Control.UAE | Sharjah, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-coordinator-finance-control-uae-americana-restaurants-united-arab-emirates-3192550) |
+| **Marriott International** | Finance Intern - BVLGARI Resort Dubai | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-intern-bvlgari-resort-dubai-marriott-international-dubai-3228559) |
+| **Etihad Airways** | Finance Officer - Accounts Receivables | Abu Dhabi, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-officer-accounts-receivables-etihad-airways-abu-dhabi-w5-2598108) |
+| **GHD** | Planning Engineer | Abu Dhabi, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/planning-engineer-ghd-abu-dhabi-w0-3848314) |
+| **AccorHotel Fairmont** | Finance Clerk (6 Months Contract) | Dubai, UAE | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/finance-clerk-6-months-contract-accorhotel-fairmont-dubai-w5-2598268) |
 | **Landmark Group** | Cost Controller_Finance and Accounts_Al Barsha Finance Citymax… | UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/cost-controller-finance-and-accounts-al-barsha-finance-citymax-hotels-hosp-al-barsha-dubai-uae-citymax-hotels-landmark-group-united-arab-emirates-3107359) |
 | **Americana Restaurants** | Accountant.Finance Control.UAE | Sharjah, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/accountant-finance-control-uae-americana-restaurants-united-arab-emirates-3105165) |
+| **Space42** | Senior Engineer - Software Development | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-engineer-software-development-space42-abu-dhabi-3095588) |
+| **Wood** | PMC Lead Material & Corrosion Engineer | UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/pmc-lead-material-and-corrosion-engineer-wood-united-arab-emirates-3083074) |
+| **EY Studio+ Nederland** | Senior Consultant AI Software Engineer- AI Hub Dubai | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-consultant-ai-software-engineer-ai-hub-dubai-ey-studio-nederland-dubai-w4-3560628) |
+| **AECOM** | Planning Engineer (Roads and Infrastructure) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/planning-engineer-roads-and-infrastructure-aecom-dubai-w4-3560923) |
+| **Caliberly** | Planning Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/planning-engineer-caliberly-abu-dhabi-w4-3563704) |
+| **Royal Jet** | B2 Licensed Aircraft Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/b2-licensed-aircraft-engineer-royal-jet-abu-dhabi-w4-3570483) |
+| **Element Materials Technology** | Associate Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/associate-engineer-element-materials-technology-dubai-w4-3570486) |
+| **Employer not named (energyjobline.com)** | Lifting Engineer Supervisor | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/lifting-engineer-supervisor-employer-not-named-energyjobline-com-dubai-w4-3572992) |
+| **AECOM** | Assistant Resident Engineer Dry Utilities | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/assistant-resident-engineer-dry-utilities-aecom-dubai-w4-3574243) |
+| **Egis Group** | Assistant Resident Engineer Site | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/assistant-resident-engineer-site-egis-group-dubai-w4-3652309) |
+| **Telnyx** | Solutions Engineer, MENA | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/solutions-engineer-mena-telnyx-dubai-w4-3653119) |
+| **Star Services** | 2nd Engineer - HLPL DP3 | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/2nd-engineer-hlpl-dp3-star-services-abu-dhabi-w1-3795714) |
+| **Star Services** | 2nd Engineer - Vessel | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/2nd-engineer-vessel-star-services-abu-dhabi-w1-3795715) |
+| **Delivery Hero** | IT Engineering Manager — Endpoint, SaaS | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/it-engineering-manager-endpoint-saas-delivery-hero-dubai-w4-3654675) |
+| **Binance** | Senior Java Engineer - Big Data | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-java-engineer-big-data-binance-dubai-w5-2598289) |
+| **Duncan & Ross** | SR. PLANNING ENGINEER | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/sr-planning-engineer-duncan-and-ross-dubai-w4-3493700) |
+| **Entertainer Fz** | SQA Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/sqa-engineer-entertainer-fz-dubai-w4-3494372) |
+| **Stantec** | Resident Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/resident-engineer-stantec-abu-dhabi-w4-3494380) |
+| **Edenred** | Software Engineer - Level 1 | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/software-engineer-level-1-edenred-dubai-w4-3494381) |
+| **CanonEurope** | CE- Resident Engineer(DXB-TTC) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/ce-resident-engineer-dxb-ttc-canoneurope-dubai-w4-3494382) |
+| **Virtusa** | Finacle Product Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/finacle-product-engineer-virtusa-dubai-w4-3494386) |
+| **Apt Resources** | Full Stack Developer and Systems Manager | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/full-stack-developer-and-systems-manager-apt-resources-dubai-w4-3494388) |
+| **AECOM** | Senior Engineer ELV (MetroBuildings) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-engineer-elv-metrobuildings-aecom-dubai-w4-3494933) |
+| **Delivery Hero** | Senior Software Engineer Growth Domain | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-growth-domain-delivery-hero-dubai-w4-3494938) |
+| **Black Box** | Application Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/application-engineer-black-box-dubai-w4-3494947) |
+| **Sobha Group** | Senior Engineer Process Excellence | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-engineer-process-excellence-sobha-group-dubai-w4-3495420) |
+| **Sisco Jobs** | Lead Planning Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/lead-planning-engineer-sisco-jobs-dubai-w4-3495423) |
+| **AtkinsRéalis** | Assistant Resident Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/assistant-resident-engineer-atkinsr-alis-abu-dhabi-w4-3495426) |
+| **Egis Group** | Material Engineer | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/material-engineer-egis-group-al-ain-w4-3495442) |
 | **Egis Group** | QAQC Material engineer | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/qaqc-material-engineer-egis-group-al-ain-w4-3496354) |
-| **AECOM** | Structure Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/structure-engineer-aecom-dubai-w4-3496355) |
-| **Element Materials Technology** | Associate Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/associate-engineer-element-materials-technology-abu-dhabi-w4-3496367) |
-| **Star Services** | Infrastructure Systems Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/infrastructure-systems-engineer-star-services-abu-dhabi-w4-3497555) |
-| **UAE Branches** | Sr Planning Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/sr-planning-engineer-uae-branches-abu-dhabi-w4-3497568) |
-| **AECOM** | Engineer Utilities | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/engineer-utilities-aecom-dubai-w4-3497575) |
-| **Egis Group** | Assistant Resident Engineer - site (Infrastructure project) | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/assistant-resident-engineer-site-infrastructure-project-egis-group-dubai-w4-3496364) |
-| **Egis Group** | Senior ELV Engineer | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-elv-engineer-egis-group-dubai-w4-3499953) |
-| **AECOM** | Senior Planning Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-planning-engineer-aecom-abu-dhabi-w4-3498692) |
-| **Lakera** | Solutions Engineer (Dubai) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/solutions-engineer-dubai-lakera-dubai-w4-3499955) |
-| **SentinelOne** | Partner Solutions Engineer, META | Dubai, UAE | Hybrid · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/partner-solutions-engineer-meta-sentinelone-dubai-w4-3499962) |
-| **Emerson** | Application Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/application-engineer-emerson-dubai-w4-3499967) |
-| **Yokogawa** | Senior Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-engineer-yokogawa-abu-dhabi-w4-3500917) |
-| **Dyson** | Senior Software Engineering Manager | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-software-engineering-manager-dyson-dubai-w4-3500919) |
-| **Archirodon Group N.V** | Technical Office Engineer (E&I) | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/technical-office-engineer-eandi-archirodon-group-n-v-abu-dhabi-w4-3500929) |
-| **First Abu Dhabi Bank** | Senior Engineer- Messaging & Collaboration (Emiratised Role) | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-engineer-messaging-and-collaboration-emiratised-role-first-abu-dhabi-bank-abu-dhabi-w4-3500934) |
-| **GHD** | Senior Dry Utilities Engineer | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-dry-utilities-engineer-ghd-abu-dhabi-w4-3500935) |
-| **Tormac Marine** | 2nd Engineer for AHTS Vessel (Aramco Contract) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/2nd-engineer-for-ahts-vessel-aramco-contract-tormac-marine-dubai-w4-3501848) |
-| **Fugro** | Regional Talent, Learning and Leadership Development Manager MEI | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/regional-talent-learning-and-leadership-development-manager-mei-fugro-dubai-w4-3501854) |
-| **Bybit** | [CH] Product Analytics Expert | Abu Dhabi, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/ch-product-analytics-expert-bybit-abu-dhabi-2988235) |
-| **HILL International** | GIS Analyst | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/gis-analyst-hill-international-abu-dhabi-w4-3485307) |
-| **VAM Systems** | Manager - Data, Analytics and AI | Remote, UAE | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/manager-data-analytics-and-ai-vam-systems-dubai-w4-3496371) |
-| **Amazon** | Business Intelligence Engineer (BIE II), AMET Crossborder Business | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/business-intelligence-engineer-bie-ii-amet-crossborder-business-amazon-dubai-w4-3526381) |
-| **dentsu** | Data & Analytics Director | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/data-and-analytics-director-dentsu-dubai-w4-3530905) |
-| **Snap Middle East FZ-LLC** | Associate, Business Intelligence Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/associate-business-intelligence-engineer-snap-middle-east-fz-llc-dubai-w4-3534756) |
-| **Amazon** | Business Intelligence Engineer II, ROW SHARP | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/business-intelligence-engineer-ii-row-sharp-amazon-dubai-w4-3541174) |
-| **Facilitative Employment Services - Kamayi** | Senior BI Engineer | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-bi-engineer-facilitative-employment-services-kamayi-dubai-w4-3541568) |
-| **Ramboll** | Business Controls & Reporting Manager "High-rise & Complex Buildings" Dubai | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/business-controls-and-reporting-manager-high-rise-and-complex-buildings-dubai-ramboll-dubai-w4-3543171) |
-| **Amazon** | Business Intelligence Engineer MENA Product Team | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/business-intelligence-engineer-mena-product-team-amazon-dubai-w4-3541561) |
-| **Aldar Education** | Manager - Reporting (Group Finance) - Aldar Education | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/manager-reporting-group-finance-aldar-education-aldar-education-abu-dhabi-3096255) |
-| **ADIB** | Relationship Manager- Wealth Coverage- UAE & International | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/relationship-manager-wealth-coverage-uae-and-international-adib-united-arab-emirates-3094890) |
-| **JPMorganChase** | 2026 Commercial & Investment Bank Global Investment Banking Analyst… | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/2026-commercial-and-investment-bank-global-investment-banking-analyst-program-off-cycle-internsh-w1-3795713) |
-| **Aggreko** | Regional Controls Lead (Middle East) | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/regional-controls-lead-middle-east-aggreko-dubai-w4-3493707) |
-| **JLL** | Senior Manager Sports, Leisure and Entertainment | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-manager-sports-leisure-and-entertainment-jll-dubai-w4-3495437) |
-| **TestHiring** | Tax Manager Direct & Indirect Tax in Dubai | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/tax-manager-direct-and-indirect-tax-in-dubai-testhiring-dubai-w4-3498693) |
-| **Caliberly** | Manager Taxation and FP A | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/manager-taxation-and-fp-a-caliberly-dubai-w4-3540021) |
-| **EY Podnikatel roku** | Indirect Tax Senior Manager - Dubai | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/indirect-tax-senior-manager-dubai-ey-podnikatel-roku-dubai-w4-3550756) |
-| **Visa** | Director, LMM New Verticals Product Lead | Dubai, UAE | Hybrid · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/director-lmm-new-verticals-product-lead-visa-dubai-w4-3498697) |
-| **Mashreq Careers** | Product Owner- Ecosystems & Platform Banking | UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/product-owner-ecosystems-and-platform-banking-mashreq-careers-united-arab-emirates-2988012) |
-| **Starzplay Arabia** | Product Manager - Android TV Operator | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/product-manager-android-tv-operator-starzplay-arabia-dubai-w4-3542134) |
-| **PayTech Nexus** | Commercial Card Product Lead | Dubai, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/commercial-card-product-lead-paytech-nexus-dubai-w4-3545942) |
+| **Black Grey** | OD & Reward Lead | Abu Dhabi, UAE | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/od-and-reward-lead-black-grey-abu-dhabi-w1-203100) |
 
 <p align="right"><a href="#global-remote--uaegcc-jobs-2026">↑ Back to top</a></p>
 
@@ -281,21 +281,40 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Al Mahara Factory** | CAD & 3D Design Engineer | Al Khobar, KSA | Visa · SAR 2,800–3,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/cad-and-3d-design-engineer-al-mahara-factory-al-khobar-w4-3280923) |
+| **Agile Consultants** | Shift Leader - Production | Jubail, KSA | Visa · SAR 10,000–12,000/mo · Tax-free | Dec 29 | [Apply →](https://tivrin.com/jobs/shift-leader-production-agile-consultants-jubail-w4-3583033) |
+| **Emerson** | Manufacturing Engineer | Dammam, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/manufacturing-engineer-emerson-saudi-arabia-3204829) |
+| **Emerson** | Flexim Manufacturing Engineer | Dammam, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/flexim-manufacturing-engineer-emerson-saudi-arabia-3204828) |
+| **NTT Data** | Manager, Managed Services Operations | Riyadh, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/manager-managed-services-operations-ntt-data-riyadh-3215645) |
+| **NTT Data** | Oracle Cloud SCM | Riyadh, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/oracle-cloud-scm-ntt-data-riyadh-3215639) |
+| **Gold Orion** | Page 5 | Doha, Qatar | Hybrid · Visa · $475–$650/day | Dec 23 | [Apply →](https://tivrin.com/jobs/page-5-gold-orion-doha-w0-3785787) |
 | **Intech/B5.008** | Lead Process Engineer | Remote, KSA | Remote · Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/lead-process-engineer-intech-b5-008-al-khobar-3113233) |
+| **Matar Al Baqmi Holding Company** | Plant Manager - Nafa Feeds | Jubail, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/plant-manager-nafa-feeds-matar-al-baqmi-holding-company-jubail-3279523) |
+| **Al Jomaih Energy and Water** | Operation Manager | KSA | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/operation-manager-al-jomaih-energy-and-water-saudi-arabia-3218634) |
+| **Fgrealty** | Procurement Manager | Doha, Qatar | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/procurement-manager-fgrealty-doha-w5-2599086) |
+| **Burjline Builders** | Brand Manager-Maserati | Sitrah, Bahrain | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/brand-manager-maserati-burjline-builders-sitrah-3194740) |
+| **Marriott International** | Club Level Manager | Bahrain | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/club-level-manager-marriott-international-bahrain-3200404) |
+| **Fa Epod Saasfaprod1** | Manager, Digitalization | Ţurayf, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/manager-digitalization-fa-epod-saasfaprod1-saudi-arabia-2980747) |
 | **Hilton** | Chief Engineer | Mecca, Makkah, KSA | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/chief-engineer-hilton-mecca-3090492) |
 | **Egis Group** | Mechanical Engineer Manager | Jeddah, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/mechanical-engineer-manager-egis-group-jeddah-2992071) |
+| **NTT Data** | Oracle Cloud OM/Logistics | Riyadh, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/oracle-cloud-om-logistics-ntt-data-riyadh-2989775) |
+| **Safe** | Sr. Manager, Special Projects | Riyadh, KSA | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/sr-manager-special-projects-safe-riyadh-3096085) |
+| **Fa Epod Saasfaprod1** | Principal Specialist, BU Data Domain | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/principal-specialist-bu-data-domain-fa-epod-saasfaprod1-saudi-arabia-2830990) |
+| **Employer not named (ezworkers.com)** | Deputy Project Manager | Jeddah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/deputy-project-manager-employer-not-named-ezworkers-com-jeddah-w6-3315942) |
+| **Lucid Motors** | Process Engineer (Paint Shop Color Harmony) | King Abdullah Economic City, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/process-engineer-paint-shop-color-harmony-lucid-motors-king-abdullah-economic-city-2825153) |
 | **Lucid Motors** | Sr. Engineer, Supplier Quality, PWT & EE | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-engineer-supplier-quality-pwt-and-ee-lucid-motors-king-abdullah-economic-city-2979917) |
-| **Lucid Motors** | Sr. Engineer, Supplier Quality, Interior & Safety | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-engineer-supplier-quality-interior-and-safety-lucid-motors-king-abdullah-economic-city-2979916) |
 | **Employer not named (Workable)** | Quality Control Engineer | Tabuk, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/quality-control-engineer-employer-not-named-workable-duba-w4-3481634) |
+| **Lucid Motors** | Sr. Engineer, Supplier Quality, Interior & Safety | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-engineer-supplier-quality-interior-and-safety-lucid-motors-king-abdullah-economic-city-2979916) |
 | **Fa Epod Saasfaprod1** | Lead Specialist, Research Metallurgist | Thuwal, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-specialist-research-metallurgist-fa-epod-saasfaprod1-saudi-arabia-2830985) |
 | **ACWA Power** | Plant Manager | KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/plant-manager-acwa-power-saudi-arabia-2825406) |
-| **Lucid Motors** | Sr. Engineer, Supplier Quality Chassis & Fastners | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-engineer-supplier-quality-chassis-and-fastners-lucid-motors-king-abdullah-economic-city-2979915) |
-| **Hilton** | Maintenance/Shift Engineer | KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/maintenance-shift-engineer-hilton-saudi-arabia-2817858) |
-| **AECOM Middle East** | Technical Ride Manager - Amusement Ride Systems | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/technical-ride-manager-amusement-ride-systems-aecom-middle-east-riyadh-w2-3670658) |
-| **Halliburton** | FF13-ESG-Shop Leader | Al Khobar, KSA | Visa | Dec 30 | [Apply →](https://tivrin.com/jobs/ff13-esg-shop-leader-halliburton-al-khobar-3105054) |
-| **Halliburton** | Svc Spec-DAS | Al Khobar, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/svc-spec-das-halliburton-al-khobar-2980908) |
-| **NAGA Engineering Consultancy** | Authority Liaison Engineer | Riyadh, KSA | See listing | Dec 28 | [Apply →](https://tivrin.com/jobs/authority-liaison-engineer-naga-engineering-consultancy-riyadh-w6-3315950) |
+| **TripleONE** | Sales Manager | Manama, Bahrain | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sales-manager-tripleone-manama-w0-3758449) |
+| **BE** | Lead - Emergency Management | Bahrain | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-emergency-management-be-bahrain-2831723) |
+| **ASMO** | Automation Implementation Manager | Dammam, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/automation-implementation-manager-asmo-saudi-arabia-2815876) |
+| **Atheer Act** | Implementation Lead | Riyadh, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/implementation-lead-atheer-act-riyadh-w4-3063808) |
+| **Linnk Group** | L3 Engineer, Service Assurance | Doha, Qatar | Hybrid · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/l3-engineer-service-assurance-linnk-group-doha-w5-226428) |
+| **Linnk Group** | Manager Procurement Sourcing | Doha, Qatar | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/manager-procurement-sourcing-linnk-group-doha-w5-226417) |
+| **Ninja** | Return Officer | Jeddah, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/return-officer-ninja-jeddah-3211454) |
+| **RETAL** | Admin Assistant | Al Khobar, Khobar, KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/admin-assistant-retal-al-khobar-3215910) |
+| **Bahri** | Vessel Operations Specialist II | KSA | Visa | Dec 31 | [Apply →](https://tivrin.com/jobs/vessel-operations-specialist-ii-bahri-saudi-arabia-3215119) |
 
 <p align="right"><a href="#global-remote--uaegcc-jobs-2026">↑ Back to top</a></p>
 
@@ -307,56 +326,50 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **True Talent Solutions Partners** | Forward Deployed Engineer | San Francisco, USA | Visa · $170k–$190k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/forward-deployed-engineer-true-talent-solutions-partners-san-francisco-3200149) |
 | **Nuffield Health** | Clinical Lead/SFA Theatres | Eastleigh, UK | Visa · £55.9k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/clinical-lead-sfa-theatres-nuffield-health-eastleigh-w4-3540406) |
-| **Jupiter Recruitment** | National Operations Manager - Dialysis | Wimbledon, UK | Visa · £80k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/national-operations-manager-dialysis-jupiter-recruitment-wimbledon-w4-3544263) |
-| **Mid Cheshire Hospitals NHS Foundation Trust** | Cardio-Respiratory Digital Systems Support/ Data Coordinator | Crewe, UK | Visa · £28.4k–£31.2k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/cardio-respiratory-digital-systems-support-data-coordinator-mid-cheshire-hospitals-nhs-foundatio-w4-3539747) |
-| **Pingcap** | Professional Services Engineer | Remote, USA | Remote · $150k–$186k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/professional-services-engineer-pingcap-bay-area-3200618) |
-| **Claroty** | Technical Account Manager - Bilingual Spanish and/or Portuguese | Remote, USA | Remote · $125k–$160k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/technical-account-manager-bilingual-spanish-and-or-portuguese-claroty-new-york-3194533) |
-| **Raft** | Senior Engineer | Costa Mesa, USA | $120k–$180k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-engineer-raft-costa-mesa-3193815) |
-| **Maesa** | Senior Manager, Package Development | New York, USA | $135k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-manager-package-development-maesa-new-york-3129063) |
-| **mthree Recruiting Portal** | Junior Developer | Chicago, USA | $62k–$67k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/junior-developer-mthree-recruiting-portal-chicago-3125155) |
-| **ESRI** | Sr. Solution Engineer – Esri Partner Network | Denver, USA | $98.6k–$173.6k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/sr-solution-engineer-esri-partner-network-esri-denver-3199975) |
-| **True Talent Solutions Partners** | Staff Backend Software Engineer | San Francisco, USA | $225k–$300k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/staff-backend-software-engineer-true-talent-solutions-partners-san-francisco-3200147) |
-| **ESRI** | Sr. GIS Solution Engineer - Geo Experience Center | Redlands, USA | $98.6k–$173.6k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/sr-gis-solution-engineer-geo-experience-center-esri-redlands-3199957) |
-| **Finni Health** | Clinic-Based Board Certified Behavior Analyst (BCBA) - Indianola, IA | USA | $70–$90/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/clinic-based-board-certified-behavior-analyst-bcba-indianola-ia-finni-health-united-states-3195907) |
-| **Oriongroup** | Continuous Improvement Lead | Remote, USA | Remote · $86k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/continuous-improvement-lead-oriongroup-omaha-3201132) |
-| **Horizonindustrieslimited** | Cybersecurity Engineer (ForeScout) | Columbus, Richmond, USA | $150k–$160k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/cybersecurity-engineer-forescout-horizonindustrieslimited-columbus-3201000) |
-| **Jerry.Ai** | Senior Product Manager, Core Product (5M to 50M users) | Remote, USA | Remote · $160k–$210k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/senior-product-manager-core-product-5m-to-50m-users-jerry-ai-bay-area-3201114) |
-| **Lookers** | Business Manager | Brighton, UK | £35k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/business-manager-lookers-brighton-3192975) |
-| **Juro** | Legal AI Outbound Specialist | Remote, UK | Remote · £50k–£55k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/legal-ai-outbound-specialist-juro-london-3125315) |
+| **Allen Motor Group** | Aftersales Manager - Gillingham Ford | Gillingham, UK | £50k–£55k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/aftersales-manager-gillingham-ford-allen-motor-group-gillingham-3218279) |
+| **Contractsadvance** | Business Development Manager | Bath, UK | Hybrid · £70k–£120k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/business-development-manager-contractsadvance-bath-3272935) |
+| **Bloomcare** | Mental Health Support Team Leader (Nights) | Manchester, UK | Visa · £14/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/mental-health-support-team-leader-nights-bloomcare-manchester-w10-4899366) |
+| **Jupiter Recruitment** | Home Care Team Leader | Lowestoft, UK | Visa · £28k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/home-care-team-leader-jupiter-recruitment-lowestoft-w5-2546072) |
+| **Jupiter Recruitment** | Domiciliary Care Team Leader | Lowestoft, UK | Visa · £28k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/domiciliary-care-team-leader-jupiter-recruitment-lowestoft-w5-2546073) |
 | **Blackpool Teaching Hospitals NHS Foundation Trust** | Healthcare Assistant | Blackpool, UK | Visa · £25.8k–£27.5k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/healthcare-assistant-blackpool-teaching-hospitals-nhs-foundation-trust-blackpool-w4-3539830) |
 | **Mersey and West Lancashire Teaching Hospitals NHS Trust** | Bank Estates & Facilities Recruitment Campaign | Southport, UK | Visa · £25.3k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/bank-estates-and-facilities-recruitment-campaign-mersey-and-west-lancashire-teaching-hospitals-n-w4-3540108) |
+| **Ministry of Justice** | Probation Officer | Ashford, UK | Visa · £37.2k–£44.5k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/probation-officer-ministry-of-justice-ashford-w5-2596432) |
+| **Ministry of Justice** | Learner Coach | Remote, UK | Remote · Visa · £37.2k–£44.5k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/learner-coach-ministry-of-justice-remote-w5-2596433) |
+| **Jupiter Recruitment** | RNLD | Great Yarmouth, UK | Visa · £23/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/rnld-jupiter-recruitment-great-yarmouth-w4-3661319) |
 | **Cardiff and Vale University Health Board** | Gender Clinician | Cardiff, UK | Visa · £114.1k–£166.6k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/gender-clinician-cardiff-and-vale-university-health-board-cardiff-w4-3540535) |
-| **Jupiter Recruitment** | Home Care Team Leader | Lowestoft, UK | Visa · £28k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/home-care-team-leader-jupiter-recruitment-lowestoft-w4-3544258) |
 | **Blackpool Teaching Hospitals NHS Foundation Trust** | Staff Nurse | Blackpool, UK | Visa · £32.1k–£39k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/staff-nurse-blackpool-teaching-hospitals-nhs-foundation-trust-blackpool-w4-3539784) |
-| **Jupiter Recruitment** | Domiciliary Care Team Leader | Lowestoft, UK | Visa · £28k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/domiciliary-care-team-leader-jupiter-recruitment-lowestoft-w4-3544259) |
 | **Bristol NHS Foundation Trust** | Reporting Radiographer | Bristol, UK | Visa · £49.4k–£56.5k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/reporting-radiographer-bristol-nhs-foundation-trust-bristol-w4-3539828) |
 | **Buckinghamshire Healthcare NHS Trust** | Specialist Podiatrist | Amersham, UK | Visa · £40k–£48.1k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/specialist-podiatrist-buckinghamshire-healthcare-nhs-trust-amersham-w4-3539751) |
 | **University College London Hospitals NHS Foundation Trust** | Trust Junior Clinical Fellow – Emergency Department | London, UK | Visa · £55.4k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/trust-junior-clinical-fellow-emergency-department-university-college-london-hospitals-nhs-founda-w4-3539913) |
 | **Barts Health NHS Trust** | Senior Paediatric Audiologist | London, UK | Visa · £46k–£54.3k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-paediatric-audiologist-barts-health-nhs-trust-london-w4-3540678) |
 | **Great Western Hospitals NHS Foundation Trust** | Consultant in Cellular Pathology | Swindon, UK | Visa · £113.6k–£150.6k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/consultant-in-cellular-pathology-great-western-hospitals-nhs-foundation-trust-swindon-w4-3539975) |
-| **Frimley Health NHS Foundation Trust** | Facilities Catering Assistant | Ascot, UK | Visa · £26.6k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/facilities-catering-assistant-frimley-health-nhs-foundation-trust-ascot-w4-3538593) |
-| **Imperial College Healthcare NHS Trust** | Porter - Charing Cross Hospital | London, UK | Visa · £31.1k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/porter-charing-cross-hospital-imperial-college-healthcare-nhs-trust-london-w4-3538792) |
-| **University Hospitals Dorset NHS Foundation Trust** | Senior Matron - Emergency Department | Bournemouth, UK | Visa · £66.6k–£77.4k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/senior-matron-emergency-department-university-hospitals-dorset-nhs-foundation-trust-bournemouth-w4-3539748) |
-| **Imperial College Healthcare NHS Trust** | Cancer Support Worker | London, UK | Visa · £34.2k–£37.4k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/cancer-support-worker-imperial-college-healthcare-nhs-trust-london-w4-3538793) |
-| **West Hertfordshire Teaching Hospitals NHS Trust** | Band 7 - Occupational Therapist, Care of the Elderly | Watford, UK | Visa · £51.7k–£58.8k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/band-7-occupational-therapist-care-of-the-elderly-west-hertfordshire-teaching-hospitals-nhs-trus-w4-3539690) |
-| **Black Country Healthcare NHS Foundation Trust** | Criminal Justice Nurse IOM Practitioner | Bloxwich, UK | Visa · £40k–£48.1k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/criminal-justice-nurse-iom-practitioner-black-country-healthcare-nhs-foundation-trust-bloxwich-w4-3539786) |
-| **Mid Cheshire Hospitals NHS Foundation Trust** | Medical Imaging Assistant | Crewe, UK | Visa · £25.8k–£27.5k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/medical-imaging-assistant-mid-cheshire-hospitals-nhs-foundation-trust-crewe-w4-3539824) |
-| **Frimley Health NHS Foundation Trust** | Sterile Services Technician | Slough, UK | Visa · £26.6k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/sterile-services-technician-frimley-health-nhs-foundation-trust-slough-w4-3538623) |
-| **Imperial College Healthcare NHS Trust** | Cancer Clinical Nurse Specialist - Neuro, H&N, Urology, Gynae & Skin | London, UK | Visa · £48k–£56.9k/yr | Dec 30 | [Apply →](https://tivrin.com/jobs/cancer-clinical-nurse-specialist-neuro-handn-urology-gynae-and-skin-imperial-college-healthcare-w4-3539826) |
-| **Crestwood Behavioral Health** | Staff Development Coordinator/Trainer | USA | $27.46–$32.79/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/staff-development-coordinator-trainer-crestwood-behavioral-health-united-states-3193397) |
-| **Positive Development** | Child Development Specialist | Burbank, USA | $20–$30/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/child-development-specialist-positive-development-burbank-3200919) |
-| **Home Genius Exteriors** | Service/Warranty Tech | Cleveland, USA | $70k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/service-warranty-tech-home-genius-exteriors-cleveland-3196095) |
-| **Terac** | Engineering Intern (2027 Summer) | San Francisco, USA | $90/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/engineering-intern-2027-summer-terac-san-francisco-3128998) |
-| **Getty Images** | Employee Experience and Relations Director | New York, USA | $156k–$233k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/employee-experience-and-relations-director-getty-images-new-york-3201157) |
-| **LifeStance Health** | Licensed Therapist (LCSW, LMHC, LMFT) | Evansville, USA | Hybrid · $84k–$107k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/licensed-therapist-lcsw-lmhc-lmft-lifestance-health-evansville-3201109) |
-| **LifeStance Health** | Licensed Professional Counselor (LCSW) | Norwalk, USA | $75.8k–$121.3k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/licensed-professional-counselor-lcsw-lifestance-health-norwalk-3201108) |
-| **Qualdoc** | Forklift / Side Loader Operator | Richmond, USA | $22/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/forklift-side-loader-operator-qualdoc-richmond-3201004) |
-| **Bdrsolutionsllc/79.00B** | Warehouse Shift Supervisor | USA | $60k–$80k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/warehouse-shift-supervisor-bdrsolutionsllc-79-00b-united-states-3201136) |
-| **Advantia Health** | Administrative Coordinator | Washington, USA | $20–$22/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/administrative-coordinator-advantia-health-washington-3201133) |
-| **Parallel** | Workplace Coordinator | Palo Alto, USA | $100k–$135k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/workplace-coordinator-parallel-palo-alto-3201125) |
-| **Parallel** | Help Desk Admin | San Francisco, Palo Alto, USA | $120k–$170k/yr | Dec 31 | [Apply →](https://tivrin.com/jobs/help-desk-admin-parallel-san-francisco-3201123) |
+| **Gold Care Homes** | Bank Domestic | Brighton, UK | £12.80/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/bank-domestic-gold-care-homes-brighton-3279017) |
+| **Electricalcompliancesafetyltd** | Electrical Equipment Tester (PAT) | Peterborough, UK | £29k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/electrical-equipment-tester-pat-electricalcompliancesafetyltd-peterborough-3284446) |
+| **Radfield Home Care** | Care Assistant | Manchester, UK | £14.50/hr | Dec 31 | [Apply →](https://tivrin.com/jobs/care-assistant-radfield-home-care-manchester-3217544) |
+| **Contractsadvance** | Sales Development Representative (SDR) | Bath, UK | Hybrid · £26.5k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/sales-development-representative-sdr-contractsadvance-bath-3272934) |
+| **Anthonynolan** | BSc Industrial Placement Student | London, UK | £26k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/bsc-industrial-placement-student-anthonynolan-london-3228711) |
+| **Dhl Group** | Customer Services Representative | UK | £28.5k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/customer-services-representative-dhl-group-united-kingdom-3285218) |
+| **TechnologyAdvice** | Account Director, Channel Sales (France & Germany) | Remote, UK | Remote · €70k–€107k/yr | Jan 1 | [Apply →](https://tivrin.com/jobs/account-director-channel-sales-france-and-germany-technologyadvice-remote-3229754) |
+| **Brand Momentum** | Retail Support Executive - Oshawa | Oshawa, Canada | From C$27/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/retail-support-executive-oshawa-brand-momentum-oshawa-3279396) |
+| **Tri County Mennonite Homes** | Personal Support Worker, Part-time, and Casual Opportunities, Nithview… | Canada | C$25.63–29.24/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/personal-support-worker-part-time-and-casual-opportunities-nithview-community-tri-county-mennonite-homes-canada-3285080) |
+| **Keter North America/E3.001** | Warehouse Supevisor | Milton, Canada | C$27–33/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/warehouse-supevisor-keter-north-america-e3-001-milton-3284478) |
+| **RhynoCare** | Registered Practical Nurse (RPN) | Multi-location | C$45/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/registered-practical-nurse-rpn-rhynocare-london-3280933) |
+| **Merchandising Consultants Associates** | Part Time Retail Sales Merchandiser | Canada | C$16–18/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/part-time-retail-sales-merchandiser-merchandising-consultants-associates-canada-3279376) |
+| **Merchandising Consultants Associates** | Marchandiseur (Merchandiser) | Canada | C$21/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/marchandiseur-merchandiser-merchandising-consultants-associates-canada-3279373) |
+| **Brand Momentum** | Floral Merchandiser - Kingston, ON | Kingston, Canada | C$19/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/floral-merchandiser-kingston-on-brand-momentum-kingston-3279390) |
+| **Internal Job Board** | Part Time Sales Ambassador - Chinook Centre | Calgary, Canada | C$18/hr | Jan 1 | [Apply →](https://tivrin.com/jobs/part-time-sales-ambassador-chinook-centre-internal-job-board-calgary-3220599) |
+| **Hormel Foods Family of Companies** | Assistant Farm Manager - Toddco-Green Brood Farm | USA | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/assistant-farm-manager-toddco-green-brood-farm-hormel-foods-family-of-companies-united-states-3285574) |
+| **Hormel Foods Family of Companies** | Rochelle Foods - Team Lead - 2nd Shift | USA | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/rochelle-foods-team-lead-2nd-shift-hormel-foods-family-of-companies-united-states-3285565) |
+| **City Of Atlanta** | DWM Intern - 2027 College Student Summer Internship – Office of Safety… | Atlanta, USA | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/dwm-intern-2027-college-student-summer-internship-office-of-safety-security-and-emergency-management-city-of-atlanta-atlanta-3285518) |
+| **Hspgroup** | Senior Program Manager | Remote, UK | Remote | Jan 1 | [Apply →](https://tivrin.com/jobs/senior-program-manager-hspgroup-remote-3279224) |
+| **AlphaSense** | Account Manager, Financial Services | London, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/account-manager-financial-services-alphasense-london-3278192) |
+| **Bettyjobboard** | Junior Insights Analyst \| Betty CA | London, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/junior-insights-analyst-betty-ca-bettyjobboard-london-3220462) |
+| **Bettyjobboard** | Junior Game Economy Designer \| Betty CA | London, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/junior-game-economy-designer-betty-ca-bettyjobboard-london-3220461) |
+| **OnTarget Communications** | Product Support & Development Engineer | Belfast, Derry, UK | Hybrid | Jan 1 | [Apply →](https://tivrin.com/jobs/product-support-and-development-engineer-ontarget-communications-belfast-3228924) |
+| **OnTarget Communications** | New Product Development Engineer R&D | Belfast, Derry, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/new-product-development-engineer-randd-ontarget-communications-belfast-3228923) |
+| **EPTA** | Refrigeration Service Engineer South Wales | Cardiff, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/refrigeration-service-engineer-south-wales-epta-cardiff-3277086) |
+| **Legalandgeneral** | Senior Research Analyst | London, UK | See listing | Jan 1 | [Apply →](https://tivrin.com/jobs/senior-research-analyst-legalandgeneral-london-3273814) |
 
 <p align="right"><a href="#global-remote--uaegcc-jobs-2026">↑ Back to top</a></p>
 
